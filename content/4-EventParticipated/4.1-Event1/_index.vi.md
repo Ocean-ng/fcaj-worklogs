@@ -48,7 +48,7 @@ pre: " <b> 4.1. </b> "
 
 ### 4. Bài học rút ra & Ứng dụng vào kỳ thực tập
 
-* **Định hình tư duy kiến trúc cho dự án nhóm SecureTable:** Những chia sẻ về hiện đại hóa ứng dụng hướng Serverless, xây dựng nền tảng dữ liệu nhất quán và tối ưu chi phí vận hành tại sự kiện ngày `29/09/2026` đã giúp nhóm mình có định hướng rất rõ khi bắt tay thiết kế dự án **SecureTable** (sử dụng S3, CloudFront, API Gateway, Lambda, DynamoDB và EventBridge Scheduler).
+* **Định hình tư duy kiến trúc cho giai đoạn dự án nhóm:** Những chia sẻ về hiện đại hóa ứng dụng hướng Serverless, xây dựng nền tảng dữ liệu nhất quán và tối ưu chi phí vận hành tại sự kiện ngày `29/09/2026` đã giúp nhóm mình có định hướng rất rõ khi bước sang giai đoạn thiết kế dự án **SecureTable** sau đó (sử dụng S3, CloudFront, API Gateway, Lambda, DynamoDB và EventBridge Scheduler).
 * **Nhận thức sớm về bảo mật dữ liệu và AI:** Dưới góc nhìn sinh viên ngành **An toàn thông tin**, mình hiểu rõ hơn tầm quan trọng của việc phân quyền dữ liệu chặt chẽ (Least Privilege IAM) và thiết lập hàng rào kiểm soát an toàn trước khi mở rộng bất kỳ tính năng tự động hóa hay AI nào.
 * **Mở rộng kết nối:** Có cơ hội giao lưu trực tiếp cùng các anh chị mentor và đồng đội trong khóa `FCAJ-FALL26` ngay từ tháng đầu tiên của kỳ thực tập.
 

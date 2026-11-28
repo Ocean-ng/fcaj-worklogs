@@ -24,6 +24,7 @@ pre: " <b> 3.1. </b> "
 * Clearly distinguished AWS's responsibility for protecting the underlying cloud infrastructure from the customer's responsibility for governing data, access permissions, and workload configurations.
 * Noted that new general-purpose S3 buckets enable all four **Block Public Access** settings by default, and newly uploaded objects are automatically encrypted at rest using **SSE-S3**.
 * Understood that **S3 Versioning** is disabled by default; when enabled, it protects against accidental overwrites and deletions by preserving multiple object versions, though retained versions consume additional storage capacity.
+* Study scope: researched and synthesized official AWS Documentation to build a solid conceptual foundation prior to hands-on resource deployment and testing.
 
 ### Lesson Learned
 

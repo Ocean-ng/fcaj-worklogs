@@ -8,22 +8,22 @@ pre: " <b> 1.8. </b> "
 
 ### Week 8 Objectives
 
-* Build internal staff operational interfaces for **SecureTable**: `Reception`, `Kitchen`, `Inventory`, and `Admin` workspaces.
-* Develop the **Admin Revenue & Security/Audit Logs** view to inspect sensitive operational changes and system security events.
-* Harden client-side rendering against **Cross-Site Scripting (XSS)** and review cost-aware encryption choices with the team.
+* Build all 4 internal Staff workspaces for **SecureTable**: Reception (`reception.html`), Kitchen (`kitchen.html`), Inventory (`inventory.html`), and Admin (`finance.html` & `audit.html`).
+* Implement shared UI helpers (`ui.js` & `shell.js`) enforcing **strict XSS prevention** by binding all API-supplied strings exclusively via `textContent` / `createTextNode` (zero `innerHTML`).
+* Align with the team on cost-effective default encryption at rest for S3 and DynamoDB.
 
 ### Tasks Implemented This Week
 
 | Day | Task | Start Date | Completion Date | Reference Material |
 |------|-----------|-------------|----------------|---------------|
-| Mon | **Developing `Reception` Table & Bill Management UI:** <br> - Build an interactive table floor map showing live statuses (Available, Occupied, Closing) <br> - Implement workflows for opening bills, reviewing table order items, and settling/closing bills | 02/11/2026 | 02/11/2026 | https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/best-practices.html |
-| Tue | **Developing `Kitchen` Queue Display UI:** <br> - Build the incoming dish queue interface with periodic polling updates <br> - Implement action controls for marking dishes completed (`Serve`) or rejecting items with explicit reason codes (`Out of Ingredient` / `Customer Request`) | 03/11/2026 | 03/11/2026 | https://docs.aws.amazon.com/lambda/latest/dg/welcome.html |
-| Wed | **Developing `Inventory` Stock Management UI:** <br> - Build forms for recording ingredient stock-in receipts, performing stock counts/adjustments, and viewing ingredient movement history | 04/11/2026 | 04/11/2026 | https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/transaction-apis.html |
-| Thu | **Building `Admin` Financial & Audit Logs Dashboard:** <br> - Design daily/summary financial reporting views for Admin users <br> - Build the **Audit Logs** viewer (`/v1/audit-logs`) displaying actor, role, action type, and timestamp for operational accountability | 05/11/2026 | 05/11/2026 | https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/sec_detect_investigate_events.html |
-| Fri | **Client-Side XSS Hardening & Security Config Review:** <br> - Sanitize and safely render user/API strings in the UI to prevent **XSS** injection issues, and verify zero secrets exist in `frontend/` <br> - Align with the team on adopting free default encryption (`SSE-S3` and DynamoDB AWS-owned keys) to stay within budget | 06/11/2026 | 06/11/2026 | https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/EncryptionAtRest.html |
+| Mon | **Developing Reception Workspace (`reception.html` & `reception.js`):** <br> - Build an interactive table overview showing `AVAILABLE`, `OCCUPIED`, and `CLOSING` states, table QR link helpers, and live bill details <br> - Implement flows for opening bills and confirming bill closure (paid, unpaid, or empty bill) | 02/11/2026 | 02/11/2026 | https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/best-practices.html |
+| Tue | **Developing Kitchen Queue Display (`kitchen.html` & `kitchen.js`):** <br> - Build per-portion kitchen slips showing table number, customer notes, and elapsed wait-time badges (highlighting items waiting >10–20 minutes) <br> - Add two-tap confirmation (`armButton`) for **Complete** actions and structured reason dialogs for **Reject** actions (out of ingredient vs. other reasons) | 03/11/2026 | 03/11/2026 | https://docs.aws.amazon.com/lambda/latest/dg/welcome.html |
+| Wed | **Developing Inventory Workspace (`inventory.html` & `inventory.js`):** <br> - Implement tabbed workflows for recording ingredient stock receipts, confirming physical stock counts, and submitting audited receipt corrections | 04/11/2026 | 04/11/2026 | https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/transaction-apis.html |
+| Thu | **Building Admin Dashboards (`finance.html` & `audit.html`):** <br> - Build the financial summary view (`finance.js`) and the read-only **Audit Dashboard** (`audit.js`) supporting 1–31 day date filtering, actor/action filters, summary bar charts, and cursor-based pagination | 05/11/2026 | 05/11/2026 | https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/sec_detect_investigate_events.html |
+| Fri | **Hardening `ui.js` Against XSS & Encryption Cost Review:** <br> - Standardize the `h()` DOM builder in `ui.js` so every dynamic field (dish names, guest notes, audit records) renders via `textContent` and `createTextNode`, **never `innerHTML`** <br> - Agree with teammates to rely on free default encryption (`SSE-S3` and DynamoDB AWS-owned keys) rather than paid customer-managed KMS keys | 06/11/2026 | 06/11/2026 | https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/EncryptionAtRest.html |
 
 ### Week 8 Achievements
 
-* Completed operational UI views across all four staff roles (`Reception`, `Kitchen`, `Inventory`, `Admin`) in a unified web portal.
-* Delivered a transparent **Audit Logs & Financial** dashboard supporting end-to-end traceability of sensitive restaurant actions.
-* Eliminated client-side XSS rendering bugs and maintained strict repository secret hygiene.
+* Completed operational web interfaces across all 4 Cognito staff roles (`RECEPTION`, `KITCHEN`, `INVENTORY`, `ADMIN`) connected through a shared navigation shell (`shell.js`).
+* Prevented **DOM-based XSS** vulnerabilities across guest notes and staff inputs through strict `textContent` rendering in `ui.js`.
+* Delivered a searchable **Audit Dashboard** giving administrators clear visibility into bill closures, dish rejections, stock-outs, and receipt adjustments.

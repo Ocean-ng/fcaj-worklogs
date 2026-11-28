@@ -8,22 +8,22 @@ pre: " <b> 1.8. </b> "
 
 ### Mục tiêu tuần 8
 
-* Xây dựng đầy đủ các màn hình nghiệp vụ nội bộ cho nhân viên trong **SecureTable**: Lễ tân (`Reception`), Bếp (`Kitchen`), Thủ kho (`Inventory`) và Quản trị viên (`Admin`).
-* Phát triển bảng theo dõi **Security & Audit Logs Dashboard** trên giao diện Admin để tra cứu lịch sử thao tác nhạy cảm và trạng thái bảo vệ hệ thống.
-* Rà soát bảo mật phía giao diện người dùng (làm sạch dữ liệu hiển thị chống **Cross-Site Scripting - XSS**) và thống nhất phương án tối ưu chi phí bảo mật cùng nhóm.
+* Phát triển đầy đủ 4 phân hệ giao diện nhân viên của **SecureTable**: Lễ tân (`reception.html`), Bếp (`kitchen.html`), Kho nguyên liệu (`inventory.html`) và Quản trị viên (`finance.html` & `audit.html`).
+* Xây dựng bộ tiện ích giao diện dùng chung (`ui.js` & `shell.js`) đảm bảo **chống tấn công XSS tuyệt đối** bằng cách gán toàn bộ dữ liệu từ API qua `textContent` (không dùng `innerHTML`).
+* Cùng nhóm thống nhất phương án mã hóa dữ liệu mặc định tối ưu chi phí trên S3 và DynamoDB.
 
 ### Các công việc thực hiện trong tuần
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 |------|-----------|-------------|----------------|---------------|
-| 2 | **Phát triển giao diện Lễ tân (`Reception`) & Sơ đồ bàn:** <br> - Xây dựng màn hình quản lý trạng thái bàn trực quan (Trống, Đang phục vụ, Đang thanh toán) <br> - Thiết kế luồng mở hóa đơn mới, xem chi tiết các món khách đã gọi tại bàn và thực hiện đóng/chốt hóa đơn | 02/11/2026 | 02/11/2026 | https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/best-practices.html |
-| 3 | **Phát triển màn hình Bếp (`Kitchen Display`):** <br> - Xây dựng giao diện hàng đợi món đang chờ chế biến, tự động làm mới định kỳ để bếp nhận đơn kịp thời <br> - Thiết kế nút xác nhận hoàn tất món (`Serve`) và từ chối món kèm lý do (`Hết nguyên liệu` / `Khách yêu cầu hủy`) | 03/11/2026 | 03/11/2026 | https://docs.aws.amazon.com/lambda/latest/dg/welcome.html |
-| 4 | **Phát triển màn hình Kho nguyên liệu (`Inventory`):** <br> - Xây dựng form ghi nhận phiếu nhập kho nguyên liệu, kiểm kê/điều chỉnh số lượng tồn kho thực tế và bảng tra cứu lịch sử biến động nguyên liệu | 04/11/2026 | 04/11/2026 | https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/transaction-apis.html |
-| 5 | **Xây dựng màn hình Admin Báo cáo & Security/Audit Logs:** <br> - Thiết kế bảng tổng hợp doanh thu theo ngày/kỳ cho Admin <br> - Xây dựng giao diện tra cứu **Audit Logs** (`/v1/audit-logs`) hiển thị rõ người thực hiện, vai trò, hành động và thời gian để dễ dàng đối chiếu khi có sai lệch số liệu | 05/11/2026 | 05/11/2026 | https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/sec_detect_investigate_events.html |
-| 6 | **Xử lý chống XSS trên Frontend & Rà soát cấu hình an toàn:** <br> - Rà soát cách render chuỗi văn bản trên giao diện để ngăn chặn lỗi **XSS** khi có dữ liệu đầu vào chứa thẻ lạ, đồng thời kiểm tra không lưu bất kỳ khóa bí mật nào trong thư mục `frontend/` <br> - Thảo luận cùng nhóm về việc sử dụng mã hóa mặc định miễn phí (`SSE-S3` và AWS-owned key của DynamoDB) thay cho KMS trả phí | 06/11/2026 | 06/11/2026 | https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/EncryptionAtRest.html |
+| 2 | **Xây dựng giao diện Lễ tân (`reception.html` & `reception.js`):** <br> - Thiết kế sơ đồ bàn trực quan hiển thị trạng thái từng bàn (`AVAILABLE`, `OCCUPIED`, `CLOSING`), bộ tạo đường dẫn/mã QR cho bàn và chi tiết hóa đơn đang mở <br> - Xây dựng luồng mở bill mới và hộp thoại xác nhận đóng bill (đã thanh toán / chưa thu / đóng bill trống) | 02/11/2026 | 02/11/2026 | https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/best-practices.html |
+| 3 | **Xây dựng màn hình Bếp (`kitchen.html` & `kitchen.js`):** <br> - Thiết kế thẻ món chờ chế biến hiển thị số bàn, ghi chú món và đồng hồ đếm thời gian chờ (cảnh báo màu khi món chờ trên 10–20 phút) <br> - Áp dụng nút bấm xác nhận 2 bước (`armButton`: bấm lần 2 mới gửi) cho thao tác **Xong** và hộp thoại chọn lý do khi **Từ chối món** (hết nguyên liệu hoặc lý do khác) để tránh bấm nhầm | 03/11/2026 | 03/11/2026 | https://docs.aws.amazon.com/lambda/latest/dg/welcome.html |
+| 4 | **Xây dựng màn hình Kho (`inventory.html` & `inventory.js`):** <br> - Phát triển các tab quản lý tồn kho nguyên liệu: lập phiếu nhập kho mới, chốt kiểm kê thực tế và điều chỉnh phiếu nhập kèm lý do minh bạch | 04/11/2026 | 04/11/2026 | https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/transaction-apis.html |
+| 5 | **Xây dựng màn hình Admin (`finance.html` & `audit.html`):** <br> - Phát triển bảng theo dõi doanh thu - chi phí nguyên liệu (`finance.js`) và trang tra cứu **Audit Dashboard** (`audit.js`) có bộ lọc theo khoảng ngày (tối đa 31 ngày), người thực hiện, loại hành động và phân trang bằng `cursor` | 05/11/2026 | 05/11/2026 | https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/sec_detect_investigate_events.html |
+| 6 | **Chuẩn hóa `ui.js` chống XSS & Thống nhất cấu hình mã hóa:** <br> - Hoàn thiện hàm tạo phần tử DOM `h()` trong `ui.js`: mọi chuỗi dữ liệu trả về từ API (tên món, ghi chú của khách, lý do hủy, lịch sử audit) đều gán qua `textContent` và `createTextNode`, **tuyệt đối không dùng `innerHTML`** <br> - Thống nhất cùng nhóm tận dụng mã hóa mặc định miễn phí (`SSE-S3` và khóa AWS-owned của DynamoDB) để giữ đúng dự toán ngân sách | 06/11/2026 | 06/11/2026 | https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/EncryptionAtRest.html |
 
 ### Kết quả đạt được trong tuần 8
 
-* Hoàn thiện trọn bộ giao diện tác nghiệp cho tất cả các bộ phận trong nhà hàng (`Reception`, `Kitchen`, `Inventory`, `Admin`) trên cùng một ứng dụng Web thống nhất.
-* Xây dựng trực quan màn hình **Audit Logs & Security** giúp người quản lý theo dõi minh bạch các thao tác đóng hóa đơn, hủy món và điều chỉnh kho.
-* Đảm bảo an toàn hiển thị dữ liệu phía trình duyệt (chống XSS) và giữ mã nguồn Frontend sạch sẽ, không chứa thông tin xác thực nhạy cảm.
+* Hoàn thành trọn bộ màn hình vận hành nội bộ cho cả 4 nhóm quyền (`RECEPTION`, `KITCHEN`, `INVENTORY`, `ADMIN`) với thanh điều hướng dùng chung (`shell.js`).
+* Loại bỏ rủi ro **DOM-based XSS** từ ghi chú đặt món của khách hoặc dữ liệu nhập liệu nhờ cơ chế dựng DOM an toàn trong `ui.js`.
+* Xây dựng giao diện **Audit Dashboard** rõ ràng, hỗ trợ đối chiếu đầy đủ các sự kiện đóng bill, từ chối món, báo hết nguyên liệu và điều chỉnh kho.

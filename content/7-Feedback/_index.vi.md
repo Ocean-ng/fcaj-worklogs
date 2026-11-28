@@ -6,42 +6,42 @@ chapter: false
 pre: " <b> 7. </b> "
 ---
 
-> Phần này là những chia sẻ và cảm nhận chân thành của mình sau 3 tháng tham gia chương trình **First Cloud AI Journey (FCAJ Workforce Bootcamp)**. Đây là một hành trình rất ý nghĩa, giúp một sinh viên chuyên ngành An toàn thông tin như mình chuyển hóa kiến thức lý thuyết thành kỹ năng thiết kế và bảo mật hạ tầng đám mây thực tế trên AWS.
+> Phần này ghi lại những chia sẻ và cảm nhận chân thành của mình trong hành trình tham gia chương trình **First Cloud AI Journey (FCAJ Workforce Bootcamp)**. Đây là trải nghiệm rất thiết thực, giúp một sinh viên chuyên ngành **An toàn thông tin** như mình chuyển hóa kiến thức lý thuyết trên giảng đường thành kỹ năng triển khai và bảo vệ ứng dụng đám mây thực tế trên AWS.
 
 ### Đánh giá chung
 
 **1. Môi trường học tập và làm việc**  
-Môi trường tại chương trình FCAJ rất cởi mở, năng động và mang tính học thuật cao. Kho tài liệu thực hành trên [cloudjourney.awsfcaj.com](https://cloudjourney.awsfcaj.com/) được hệ thống hóa bài bản từ cơ bản đến nâng cao, giúp thực tập sinh có lộ trình rõ ràng để tự học và làm lab mỗi ngày. Không khí trao đổi tích cực trong cộng đồng cũng tạo động lực lớn để mình hoàn thành tốt các mục tiêu hàng tuần.
+Môi trường tại chương trình FCAJ rất cởi mở, năng động và nghiêm túc. Hệ thống bài thực hành trên [cloudjourney.awsfcaj.com](https://cloudjourney.awsfcaj.com/) được sắp xếp bài bản từ nền tảng hạ tầng đến kiến trúc Serverless hiện đại, giúp thực tập sinh có lộ trình rõ ràng để tự học và làm lab mỗi tuần. Tinh thần hỗ trợ lẫn nhau trong nhóm dự án và lớp thực tập tạo động lực lớn để mình hoàn thành tốt các mục tiêu đề ra.
 
 **2. Sự hỗ trợ của Mentor và Team Admin**  
-Các anh chị Mentor và đội ngũ Admin hỗ trợ rất tận tâm và chuyên nghiệp. Khi mình gặp vướng mắc trong quá trình thiết kế kiến trúc hay xử lý các lỗi cấu hình mạng VPC, phân giải DNS và phân quyền IAM Policy, các anh chị luôn định hướng cách đọc log, phân tích nguyên nhân gốc rễ để mình tự hiểu bản chất vấn đề thay vì chỉ đưa câu trả lời sẵn. Lịch trình, quy định và tiêu chí đánh giá cũng được phổ biến rất minh bạch ngay từ tuần đầu tiên.
+Các anh chị Mentor và đội ngũ Admin hỗ trợ rất tận tâm, sát sao. Khi nhóm mình gặp vướng mắc trong quá trình thiết kế luồng hệ thống, cấu hình mạng VPC, thiết lập CloudFront OAC, tích hợp xác thực Cognito hay rà soát quyền IAM Policy, các anh chị luôn gợi mở hướng kiểm tra log và đối chiếu tài liệu gốc của AWS để tụi mình hiểu tận gốc bản chất vấn đề. Lịch trình, nội quy và tiêu chí đánh giá cũng được phổ biến rất minh bạch ngay từ đầu kỳ.
 
 **3. Sự phù hợp giữa chương trình và chuyên ngành An toàn thông tin**  
-Nội dung thực tập khớp tuyệt vời với định hướng chuyên ngành **An toàn thông tin (Information Assurance)** của mình tại Đại học FPT. Bên cạnh việc nắm vững nền tảng hạ tầng (VPC, EC2, S3, RDS, Serverless), mình được trực tiếp triển khai các giải pháp bảo mật đám mây tiêu chuẩn doanh nghiệp như IAM Least Privilege, SSM Session Manager, AWS PrivateLink / VPC Endpoints, KMS, WAF, CloudTrail, GuardDuty và Security Hub.
+Nội dung thực tập gắn kết rất sát với chuyên ngành **An toàn thông tin (Information Assurance)** của mình tại Đại học FPT. Bên cạnh việc nắm vững các dịch vụ cốt lõi (VPC, EC2, S3, RDS, DynamoDB, API Gateway, Lambda), mình được trực tiếp tìm hiểu và vận dụng các cơ chế bảo mật thực tế trên AWS như **Shared Responsibility Model**, **IAM Least Privilege**, **SSM Session Manager**, **S3 Block Public Access & CloudFront OAC**, **Amazon Cognito (OAuth 2.0 + PKCE)**, **AWS WAF**, **CloudWatch** và **AWS CloudTrail**.
 
 **4. Cơ hội học hỏi & phát triển kỹ năng toàn diện**  
-Không chỉ nâng cao năng lực kỹ thuật trên AWS, kỳ thực tập còn giúp mình rèn luyện tư duy thiết kế hệ thống theo **AWS Well-Architected Framework**, kỹ năng ước tính và tối ưu hóa chi phí bằng **AWS Pricing Calculator**, kỹ năng sử dụng Git/Hugo để xuất bản tài liệu kỹ thuật song ngữ, cũng như thói quen ghi chép nhật ký công việc (Worklog) chuyên nghiệp.
+Không chỉ nâng cao kỹ năng kỹ thuật trên AWS, kỳ thực tập còn rèn luyện cho mình tư duy thiết kế theo **AWS Well-Architected Framework**, thói quen ước tính và kiểm soát chi phí thực tế với **AWS Pricing Calculator / AWS Budgets**, kỹ năng phối hợp nhóm 4 người thống nhất hợp đồng API - Frontend - Backend, sử dụng Git/Hugo để xuất bản báo cáo song ngữ và ghi chép Worklog trung thực, kỷ luật.
 
-**5. Văn hóa chia sẻ của cộng đồng AWS Study Group**  
-Tinh thần *"Learn and Share"* của cộng đồng First Cloud Journey là điều mình ấn tượng nhất. Việc mỗi thực tập sinh tự xây dựng lại một bài Workshop hoàn chỉnh và viết các bài Blog kỹ thuật không chỉ giúp bản thân hiểu sâu kiến thức mà còn đóng góp nguồn tài liệu tiếng Việt chất lượng cho các thế hệ sinh viên tiếp theo.
+**5. Văn hóa chia sẻ của cộng đồng AWS Study Group VN**  
+Tinh thần *"Learn and Share"* của cộng đồng First Cloud AI Journey là điều mình ấn tượng nhất. Việc cùng nhóm xây dựng một dự án thực tế kèm bộ tài liệu **Workshop** hướng dẫn từng bước và tự biên soạn các bài viết chia sẻ về bảo mật AWS trên nhóm học tập đã giúp mình nhớ sâu kiến thức hơn rất nhiều so với chỉ đọc lý thuyết.
 
 ---
 
 ### Trả lời các câu hỏi tổng kết
 
 * **Điều mình hài lòng nhất trong thời gian thực tập:**  
-  Được trực tiếp thực hành ("hands-on") trên tài khoản AWS thật với các bài toán sát thực tế doanh nghiệp, đồng thời được tham dự các buổi hội thảo chuyên môn trực tiếp tại văn phòng AWS Việt Nam (Bitexco Financial Tower) để lắng nghe kinh nghiệm từ các chuyên gia Solutions Architect.
+  Được trực tiếp bắt tay làm sản phẩm thực tế trên tài khoản AWS thật cùng các bạn trong nhóm dự án **SecureTable**, đồng thời được tham dự 3 buổi hội thảo và trò chuyện chuyên môn trực tiếp tại văn phòng AWS Việt Nam (Tầng 26 Bitexco) - đặc biệt là buổi gặp gỡ CTO Amazon Dr. Werner Vogels và các anh chị Solutions Architect.
 
 * **Điều chương trình có thể cải thiện thêm cho các khóa sau:**  
-  Chương trình có thể tổ chức thêm các buổi giao lưu ngắn (Tech Talk / Peer Review) theo từng nhóm chuyên ngành (ví dụ nhóm Cloud Security, nhóm Serverless/Backend, nhóm Data/AI) ở giữa kỳ thực tập để các bạn thực tập sinh có thêm cơ hội trao đổi chéo và góp ý kiến trúc cho nhau.
+  Chương trình có thể tổ chức thêm các buổi rà soát chéo ngắn (Peer Review / Architecture Clinic) theo từng nhóm đề tài (như nhóm Serverless Web, nhóm Cloud Security, nhóm Data/AI) ở khoảng tuần 7–8 để các nhóm kịp thời phát hiện sớm các điểm nghẽn cấu hình hoặc tối ưu chi phí trước khi bước vào giai đoạn hoàn thiện Demo.
 
 * **Nếu giới thiệu cho bạn bè, mình có khuyên họ thực tập tại FCAJ không?**  
-  **Chắc chắn là Có.** Đặc biệt với các bạn sinh viên ngành An toàn thông tin, Kỹ thuật phần mềm hay Hệ thống thông tin muốn xây dựng nền tảng Cloud vững chắc, chương trình FCAJ là môi trường thực tế và bài bản nhất để bắt đầu sự nghiệp với hệ sinh thái AWS.
+  **Chắc chắn là Có.** Với các bạn sinh viên ngành An toàn thông tin, Kỹ thuật phần mềm hay Hệ thống thông tin muốn xây dựng nền tảng Cloud vững chắc qua làm dự án thật, chương trình FCAJ là môi trường rèn luyện bài bản và thực tế nhất để bắt đầu với hệ sinh thái AWS.
 
 ---
 
 ### Đề xuất & Lời cảm ơn
 
-Mình mong chương trình **First Cloud AI Journey** sẽ tiếp tục duy trì và phát triển thêm nhiều chủ đề thực hành chuyên sâu về **Cloud Security, DevSecOps và Bảo mật ứng dụng Generative AI (Amazon Bedrock Security)**.
+Mình mong chương trình **First Cloud AI Journey** sẽ tiếp tục duy trì và mở rộng thêm nhiều chủ đề thực hành chuyên sâu về **Bảo mật ứng dụng Serverless, DevSecOps và An toàn cho ứng dụng AI trên AWS**.
 
-Em xin gửi lời cảm ơn chân thành nhất tới các anh chị Mentor, đội ngũ Admin chương trình First Cloud AI Journey và Công ty TNHH Amazon Web Services Việt Nam đã tạo điều kiện, đồng hành và truyền cảm hứng cho em trong suốt kỳ thực tập vừa qua!
+Em xin gửi lời cảm ơn chân thành nhất tới các anh chị Mentor, đội ngũ Admin chương trình First Cloud AI Journey, Công ty TNHH Amazon Web Services Việt Nam cùng các bạn đồng đội trong nhóm **SecureTable** đã đồng hành, hỗ trợ và truyền cảm hứng cho em trong suốt kỳ thực tập!

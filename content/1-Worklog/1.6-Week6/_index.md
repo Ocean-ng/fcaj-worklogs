@@ -8,22 +8,22 @@ pre: " <b> 1.6. </b> "
 
 ### Week 6 Objectives
 
-* Initialize the `React + Vite` Frontend codebase for **SecureTable**, designing a clean, responsive layout suited for both mobile diners (scanning QR codes) and tablet/desktop staff.
-* Implement a bilingual **Vietnamese - English (`VI / EN`)** localization layer and client-side routing separating customer and staff portals.
-* Study secure static website hosting on a **private Amazon S3 Bucket** delivered via **Amazon CloudFront** with **Origin Access Control (OAC)** and the **CloudFront Free Plan**.
+* Design mobile-first UI wireframes tailored for both mobile diners (scanning table QR codes) and tablet/desktop restaurant staff.
+* Prototype UI layouts locally and align with the team on standardizing the AWS production Frontend (`FrontEnd/`) as **zero-dependency static `HTML, CSS, and JavaScript`** so Workshop readers can upload files directly to **Amazon S3 + CloudFront** without complex build toolchains.
+* Study private S3 hosting secured with **CloudFront Origin Access Control (OAC)** under the **CloudFront Free Plan**.
 
 ### Tasks Implemented This Week
 
 | Day | Task | Start Date | Completion Date | Reference Material |
 |------|-----------|-------------|----------------|---------------|
-| Mon | **Designing SecureTable Sitemap & UI Wireframes:** <br> - Sketch responsive layouts for the customer portal (Home, categorized Menu, QR Table Ordering Cart) and the internal Staff POS portal <br> - Prioritize mobile readability for guests scanning table QR codes | 19/10/2026 | 19/10/2026 | https://000079.awsfcaj.com/ |
-| Tue | **Scaffolding React + Vite Frontend & SPA Routing:** <br> - Set up the `frontend/` directory structure (`src/components`, `src/pages`, `src/services`, `public/`) <br> - Configure hash-based SPA routing separating customer views (`#/`, `#/menu`) from staff views (`#/staff`) for seamless S3/CloudFront static delivery | 20/10/2026 | 20/10/2026 | https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/GettingStarted.SimpleDistribution.html |
-| Wed | **Implementing Bilingual Localization (`VI / EN`):** <br> - Build an `i18n` translation module enabling instant `VI / EN` switching across navigation menus, table statuses, dish statuses, and user notifications | 21/10/2026 | 21/10/2026 | https://docs.aws.amazon.com/wellarchitected/latest/serverless-applications-lens/web-applications.html |
-| Thu | **Studying Private S3 Hosting with CloudFront OAC:** <br> - Study AWS documentation on hosting SPAs **without public S3 Static Website Hosting**: keeping **Block all public access** enabled and granting read access solely to CloudFront via **Origin Access Control (SigV4)** | 22/10/2026 | 22/10/2026 | https://000094.awsfcaj.com/ <br> https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-content-restricting-access-to-s3.html |
-| Fri | **CloudFront Free Plan Review & `.env` Contract Alignment:** <br> - Review **CloudFront Free Plan** allowances (including bundled AWS WAF capabilities) <br> - Align `VITE_*` environment variables (`VITE_API_GATEWAY_URL`, `VITE_COGNITO_USER_POOL_ID`, `VITE_COGNITO_CLIENT_ID`) in `.env.example` with Backend/Infra teammates | 23/10/2026 | 23/10/2026 | https://000026.awsfcaj.com/ |
+| Mon | **Designing SecureTable Sitemap & UI Wireframes:** <br> - Sketch screen flows for table QR guests (`/?table=T01`) and the 4 Staff workspaces (`Reception`, `Kitchen`, `Inventory`, `Admin`) <br> - Choose a high-contrast warm palette (`#efe4c8` / `#a34925`) optimized for fast readability on phones and tablets | 19/10/2026 | 19/10/2026 | https://000079.awsfcaj.com/ |
+| Tue | **Local UI Prototyping & Production Static Page Standardization:** <br> - Experiment with local UI layouts (including a bilingual `React + Vite` mockup for visual menu/layout exploration) <br> - Agree with teammates to structure the deployed AWS `FrontEnd/` using **dependency-free static HTML/CSS/JS** (`index.html`, `table.html`, `login.html`, `callback.html`, `reception.html`, `kitchen.html`, `inventory.html`, `finance.html`, `audit.html`) for clean S3 upload in the Workshop | 20/10/2026 | 20/10/2026 | https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/GettingStarted.SimpleDistribution.html |
+| Wed | **Building Shared Styles (`style.css`), SVG Sprite (`icons.svg`) & `index.html`:** <br> - Author the shared responsive stylesheet (`style.css`), lightweight SVG icon sprite (`icons.svg`, `favicon.svg`), and root entry router `index.html` (redirecting `?table=T01` to `/table.html`, or `/login.html` when no table parameter is present) | 21/10/2026 | 21/10/2026 | https://docs.aws.amazon.com/wellarchitected/latest/serverless-applications-lens/web-applications.html |
+| Thu | **Studying Private S3 Hosting with CloudFront OAC:** <br> - Review AWS documentation on serving static sites **without public S3 Static Website Hosting**: keeping `ACLs disabled` and **Block all public access** enabled while granting read access exclusively to CloudFront via **Origin Access Control (Sign requests)** | 22/10/2026 | 22/10/2026 | https://000094.awsfcaj.com/ <br> https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-content-restricting-access-to-s3.html |
+| Fri | **CloudFront Free Plan Review & Designing `config.js`:** <br> - Review **CloudFront Free Plan** allowances (including bundled AWS WAF protection) <br> - Design an isolated `config.js` file (`Object.freeze({ cognitoDomain, clientId, userPoolId })`) so Cognito settings can be updated on S3 without touching application logic | 23/10/2026 | 23/10/2026 | https://000026.awsfcaj.com/ |
 
 ### Week 6 Achievements
 
-* Built a clean, responsive `React + Vite` frontend foundation with full Vietnamese and English (`VI / EN`) language support.
-* Established a clear `.env` integration contract with Backend and Infrastructure teammates to avoid Git merge conflicts.
-* Mastered private S3 origin security using **CloudFront Origin Access Control (OAC)** and `index.html` root object configuration.
+* Established a clean, dependency-free static `HTML/CSS/JS` Frontend structure ready for direct Amazon S3 + CloudFront deployment alongside local UI prototypes.
+* Implemented clean entry routing separating table QR guests (`index.html?table=T01` -> `table.html`) from restaurant staff (`login.html`).
+* Mastered **Private S3 + CloudFront OAC** security principles and secret-free frontend configuration via `config.js`.

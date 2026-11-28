@@ -48,7 +48,7 @@ pre: " <b> 4.1. </b> "
 
 ### 4. Key Takeaways & Application to My Internship
 
-* **Shaping Our SecureTable Project Architecture:** Insights on Serverless modernization, structured data foundations, and early cost awareness from the `29/09/2026` event directly informed our team's design of **SecureTable** (combining S3, CloudFront, API Gateway, Lambda, DynamoDB, and EventBridge Scheduler).
+* **Shaping Our Mindset for the Upcoming Team Project:** Insights on Serverless modernization, structured data foundations, and early cost awareness from the `29/09/2026` event gave our team a clear architectural direction when we later moved into designing **SecureTable** (combining S3, CloudFront, API Gateway, Lambda, DynamoDB, and EventBridge Scheduler).
 * **Data Governance & Security Mindset:** As an **Information Assurance** student, the discussions reinforced why strict data access boundaries (Least-Privilege IAM) and security guardrails must precede automation or AI adoption.
 * **Early Cohort Connection:** Provided an energizing opportunity to connect in person with mentors and fellow `FCAJ-FALL26` teammates during the first month of the internship.
 
