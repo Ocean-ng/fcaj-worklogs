@@ -32,7 +32,7 @@ After consolidating functions that handle related business operations, SecureTab
 | `SecureTable-Report` | Generate and send scheduled reports | EventBridge Scheduler |
 | `SecureTable-Backup` | Initiate DynamoDB backups to S3 | EventBridge Scheduler |
 
-**Note:** `Report` and `Backup` do not require public API endpoints. EventBridge schedules, SNS configuration, and S3 backups will be covered in [5.7 – Automated Reporting & Data Backup](5.7-Automation).
+**Note:** `Report` and `Backup` do not require public API endpoints. EventBridge schedules, SNS configuration, and S3 backups will be covered in [5.7 – Automated Reporting & Data Backup](../5.7-Automation).
 
 ## 3. Deployment Order
 

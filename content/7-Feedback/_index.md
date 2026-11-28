@@ -11,7 +11,7 @@ pre: " <b> 7. </b> "
 ### General Evaluation
 
 **1. Learning and Working Environment**  
-The FCAJ environment is open, motivating, and well-structured. The curated lab library on `awsstudygroup.com` provides a clear progression from cloud fundamentals to advanced architectures, enabling interns to build disciplined daily self-study and hands-on lab habits.
+The FCAJ environment is open, motivating, and well-structured. The curated lab library on [cloudjourney.awsfcaj.com](https://cloudjourney.awsfcaj.com/) provides a clear progression from cloud fundamentals to advanced architectures, enabling interns to build disciplined daily self-study and hands-on lab habits.
 
 **2. Support from Mentors and the Admin Team**  
 The mentors and program coordinators were consistently supportive and professional. Whenever I encountered challenges with VPC routing, hybrid DNS resolution, or IAM policy scoping, mentors guided me on how to inspect logs and analyze root causes rather than simply giving away the answer. Program schedules, guidelines, and evaluation criteria were also communicated clearly from Week 1.

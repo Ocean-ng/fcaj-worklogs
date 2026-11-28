@@ -50,5 +50,5 @@ CloudFront provides a domain name in the format `dxxxxxxxxxxxxx.cloudfront.net`.
 
 **Notes:**
 - The **six-month AWS Free Plan** and the **CloudFront Free Plan** are separate programs. Verify that the distribution is using the CloudFront Free Plan to keep the included features within the free usage limits.
-- **AWS WAF** has been enabled for CloudFront. Its configuration and monitoring will be covered in [5.8 – Security Hardening & System Monitoring](5.8-Security/).
-- If you cannot create a distribution because your account requires verification, follow [5.2 – Prerequisites](5.2-Prerequisite).
+- **AWS WAF** has been enabled for CloudFront. Its configuration and monitoring will be covered in [5.8 – Security Hardening & System Monitoring](../5.8-Security/).
+- If you cannot create a distribution because your account requires verification, follow [5.2 – Prerequisites](../5.2-Prerequisite).

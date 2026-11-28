@@ -11,7 +11,7 @@ pre: " <b> 7. </b> "
 ### Đánh giá chung
 
 **1. Môi trường học tập và làm việc**  
-Môi trường tại chương trình FCAJ rất cởi mở, năng động và mang tính học thuật cao. Kho tài liệu thực hành trên `awsstudygroup.com` được hệ thống hóa bài bản từ cơ bản đến nâng cao, giúp thực tập sinh có lộ trình rõ ràng để tự học và làm lab mỗi ngày. Không khí trao đổi tích cực trong cộng đồng cũng tạo động lực lớn để mình hoàn thành tốt các mục tiêu hàng tuần.
+Môi trường tại chương trình FCAJ rất cởi mở, năng động và mang tính học thuật cao. Kho tài liệu thực hành trên [cloudjourney.awsfcaj.com](https://cloudjourney.awsfcaj.com/) được hệ thống hóa bài bản từ cơ bản đến nâng cao, giúp thực tập sinh có lộ trình rõ ràng để tự học và làm lab mỗi ngày. Không khí trao đổi tích cực trong cộng đồng cũng tạo động lực lớn để mình hoàn thành tốt các mục tiêu hàng tuần.
 
 **2. Sự hỗ trợ của Mentor và Team Admin**  
 Các anh chị Mentor và đội ngũ Admin hỗ trợ rất tận tâm và chuyên nghiệp. Khi mình gặp vướng mắc trong quá trình thiết kế kiến trúc hay xử lý các lỗi cấu hình mạng VPC, phân giải DNS và phân quyền IAM Policy, các anh chị luôn định hướng cách đọc log, phân tích nguyên nhân gốc rễ để mình tự hiểu bản chất vấn đề thay vì chỉ đưa câu trả lời sẵn. Lịch trình, quy định và tiêu chí đánh giá cũng được phổ biến rất minh bạch ngay từ tuần đầu tiên.
