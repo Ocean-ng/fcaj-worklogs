@@ -8,7 +8,7 @@ pre: " <b> 1. </b> "
 
 Trong phần này là toàn bộ nhật ký công việc hàng ngày (**Daily Worklog**) trong kỳ thực tập chương trình **First Cloud AI Journey (FCAJ Workforce Bootcamp)** kéo dài trong **12 tuần** (từ ngày **14/09/2026 đến ngày 14/12/2026**).
 
-Là sinh viên chuyên ngành **An toàn thông tin (Information Assurance)** đảm nhận vai trò **Frontend Developer, Bảo mật giao diện & Quay dựng Demo sản phẩm** trong dự án nhóm **SecureTable** (Hệ thống quản lý nguyên liệu và gọi món bằng mã QR trên nền tảng AWS Serverless tại Region `ap-southeast-1`), nhật ký ghi nhận trung thực quá trình học tập nền tảng AWS Cloud & Security trong tháng đầu, tiếp nối bằng quá trình thiết kế giao diện Guest & 4 phân hệ Staff (`Reception`, `Kitchen`, `Inventory`, `Admin`), tích hợp xác thực **Amazon Cognito (OAuth 2.0 Authorization Code + PKCE)**, bảo vệ hiển thị chống XSS, triển khai Frontend tĩnh lên **Private S3 + CloudFront (OAC, AWS WAF, `/v1/*` API routing)** và thực hiện quay Demo sản phẩm cho nhóm.
+Là sinh viên chuyên ngành **An toàn thông tin** đảm nhận vai trò **Frontend Developer, Bảo mật giao diện & Quay dựng Demo sản phẩm** trong dự án nhóm **SecureTable** (Hệ thống quản lý nguyên liệu và gọi món bằng mã QR trên nền tảng AWS Serverless tại Region `ap-southeast-1`), nhật ký ghi nhận trung thực quá trình học tập nền tảng AWS Cloud & Security trong tháng đầu, tiếp nối bằng quá trình thiết kế giao diện Guest & 4 phân hệ Staff (`Reception`, `Kitchen`, `Inventory`, `Admin`), tích hợp xác thực **Amazon Cognito (OAuth 2.0 Authorization Code + PKCE)**, bảo vệ hiển thị chống XSS, triển khai Frontend tĩnh lên **Private S3 + CloudFront (OAC, AWS WAF, `/v1/*` API routing)** và thực hiện quay Demo sản phẩm cho nhóm.
 
 Danh mục worklog từng tuần:
 
