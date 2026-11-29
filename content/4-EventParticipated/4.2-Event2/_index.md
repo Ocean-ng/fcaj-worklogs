@@ -11,49 +11,49 @@ pre: " <b> 4.2. </b> "
 ### 1. Event Information
 
 * **Event Name:** Fireside Chat with Dr. Werner: Navigating the Future of Cloud & AI in Vietnam
-* **Keynote Speaker:** **Dr. Werner Vogels** - Vice President & Chief Technology Officer (VP & CTO) at Amazon
-* **Organizer:** AWS First Cloud AI Journey x Amazon (Hosted by **Huynh Hoang Long**)
-* **Date & Time:** 10:30 – 12:30, Friday, 02/10/2026
+* **Keynote Speaker:** **Dr. Werner Vogels** - Vice President & Chief Technology Officer at Amazon
+* **Organizer:** AWS First Cloud AI Journey x Amazon - Hosted by **Huynh Hoang Long**
+* **Date & Time:** 10:30 - 12:30, Friday, 02/10/2026
 * **Location:** 26th Floor, Bitexco Financial Tower, 02 Hai Trieu Street, District 1, Ho Chi Minh City
-* **Role:** Attendee (First Cloud AI Journey Intern)
+* **Role:** Attendee
 * **Event Post on AWS Study Group VN:** [View Official Event Post on Facebook Group](https://www.facebook.com/groups/awsstudygroupfcj/permalink/2293508058080820/)
 
-![Group photo with Dr. Werner Vogels (CTO of Amazon) and First Cloud AI Journey interns at the AWS Vietnam Office](/images/4-EventParticipated/event2-werner-group.jpg)
+![Group photo with Dr. Werner Vogels and First Cloud AI Journey interns at the AWS Vietnam Office](/images/4-EventParticipated/event2-werner-group.jpg)
 
 ---
 
 ### 2. Event Purpose
 
-* Provide an exclusive, in-person fireside conversation between **Dr. Werner Vogels (CTO of Amazon)** and young cloud engineers and **First Cloud AI Journey** interns in Vietnam.
-* Share strategic insights on cloud innovation, artificial intelligence, and the technologies shaping the future of business and society in Vietnam and Southeast Asia.
-* Inspire the next generation of Vietnamese builders with distributed systems engineering principles, Amazon's **"Invent and Simplify"** culture, and career guidance for the Cloud & AI era.
+* Bring **Dr. Werner Vogels - CTO of Amazon** together in person with young engineers and **First Cloud AI Journey** interns in Vietnam.
+* Share perspectives on cloud computing, artificial intelligence, and solving practical business and social challenges in Vietnam.
+* Encourage engineering students with pragmatic system design principles, Amazon's **"Invent and Simplify"** mindset, and career advice for the Cloud & AI era.
 
 ---
 
 ### 3. Key Highlights from Dr. Werner Vogels' Session
 
-#### 1. "The Frugal Architect" & Pragmatic System Design
-* **Security and Cost as First-Class Non-Functional Requirements:** Building on the cloud is not just about making features work; **Security**, **Resilience**, and **Cost Awareness** must be architected in from Day 1.
-* **"Everything fails, all the time":** Distributed systems must be designed assuming components will fail or face threats. Transactional consistency, automated backups, and blast-radius reduction are essential for continuous availability.
+#### 1. "The Frugal Architect" in System Design
+* **Design for Cost and Security from Day 1:** Building on the cloud goes beyond getting features running; security, resilience, and cost awareness belong in the initial architecture design.
+* **"Everything fails, all the time":** Real-world systems inevitably face network hiccups and component failures, making transactional consistency, scheduled backups, and small blast radii essential.
 
-#### 2. From AI Hype to Solving Real-World Problems in Vietnam
-* Generative AI does not replace core software and cloud engineering fundamentals; rather, **well-governed data** and **secure cloud infrastructure** are prerequisites for effective AI adoption.
-* Encouraged Vietnamese students and builders to apply Cloud and AI to solve high-impact local problems-such as digitizing small businesses and restaurants, smart agriculture, education, and cybersecurity.
+#### 2. Applying Cloud & AI to Everyday Problems in Vietnam
+* Generative AI cannot replace solid software engineering; clean, well-managed data and secure cloud infrastructure come first before AI can deliver lasting value.
+* Students were encouraged to tackle relatable local problems such as helping small eateries and shops digitize operations, improving education, supporting agriculture, and strengthening cybersecurity.
 
-#### 3. Security and Responsibility in the Age of AI
-* From an Information Security perspective, cloud and AI workloads require strict data access governance (IAM), end-to-end encryption, and safety guardrails to protect customer privacy.
-* While AI coding assistants accelerate development velocity, **the human engineer remains fully accountable** for reviewing every configuration line and IAM policy before production deployment.
+#### 3. Engineering Accountability for Security
+* Whenever data moves to the cloud or connects with AI services, tight IAM access boundaries and data protection must stay front and center.
+* AI coding tools can speed up development, yet the human engineer remains fully responsible for reading and verifying every configuration setting and IAM policy before going live.
 
-#### 4. Advice for Young Engineers and Students in Vietnam
-* **Master the Fundamentals:** Deeply understand computer networking (DNS, TCP/IP, routing), operating systems, databases, and identity security-tools evolve rapidly, but distributed systems fundamentals endure.
-* **Learn by Building ("Build, Break, and Learn"):** Move beyond passive reading; build real systems on AWS, test failure scenarios, and share knowledge back with the community.
+#### 4. Advice for Technology Students
+* **Master Core Fundamentals:** Invest deeply in networking concepts such as DNS, TCP/IP, and routing, alongside operating systems, databases, and identity security, because tools change quickly while fundamentals last.
+* **Learn by Building Real Projects:** Go beyond reading guides passively; build working systems on AWS, test failure cases, and share lessons back with peers.
 
 ---
 
 ### 4. Key Takeaways & Application to My Internship
 
-* **Embracing "Invent and Simplify" & "The Frugal Architect":** Hearing directly from Amazon's CTO reinforced that the best architecture is the simplest one meeting security, reliability, and cost goals-directly reflected in our **SecureTable** Serverless architecture (~$7.60/month estimated budget).
-* **Strengthening My Cloud Security Focus:** Dr. Werner's emphasis that *"Security must be built in from Day 1, not bolted on later"* guided my 12-week practice: from Root MFA and Least-Privilege IAM Roles to locking down S3 origins with CloudFront OAC and maintaining dual-layer CloudTrail / DynamoDB Audit Logs.
+* **Putting "Invent and Simplify" and "The Frugal Architect" into Practice:** Hearing directly from Amazon's CTO showed me that strong architectures stay simple, secure, and budget-conscious - the exact approach our team took with **SecureTable**'s Serverless design at a $7.60/month budget estimate.
+* **Maintaining Security Discipline Across All 12 Weeks:** Dr. Werner's reminder that *"Security must be built in from Day 1, not bolted on later"* guided my habits throughout the internship, from Root MFA and private S3 + CloudFront OAC to secret-free Cognito PKCE sign-in and CloudTrail / Audit Logs verification.
 
 ---
 

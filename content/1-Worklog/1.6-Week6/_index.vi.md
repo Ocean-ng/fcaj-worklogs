@@ -8,22 +8,22 @@ pre: " <b> 1.6. </b> "
 
 ### Mục tiêu tuần 6
 
-* Phác thảo bố cục giao diện (Wireframe) tối giản, ưu tiên hiển thị rõ ràng trên điện thoại (cho khách quét mã QR tại bàn) và máy tính bảng/laptop (cho nhân viên).
-* Thử nghiệm bản mẫu giao diện cục bộ và thống nhất cùng nhóm chuẩn hóa bộ mã nguồn **Frontend tĩnh thuần (`HTML, CSS, JavaScript`)** để triển khai trực tiếp lên **Amazon S3 + CloudFront** không phụ thuộc bước build phức tạp khi người học làm theo Workshop.
-* Nghiên cứu mô hình bảo vệ S3 Bucket riêng tư bằng **CloudFront Origin Access Control (OAC)** và gói **CloudFront Free Plan**.
+* Phác thảo bố cục màn hình gọn gàng, dễ nhìn trên điện thoại khi khách quét mã QR tại bàn lẫn trên laptop/máy tính bảng của nhân viên.
+* Dựng thử bản mẫu giao diện trên máy cá nhân và thống nhất với nhóm viết bản triển khai chính thức bằng **HTML, CSS, JavaScript thuần** để tải thẳng lên **Amazon S3 + CloudFront** mà không cần bước đóng gói phức tạp.
+* Tìm hiểu cách khóa S3 Bucket riêng tư bằng **CloudFront Origin Access Control** và phạm vi gói **CloudFront Free Plan**.
 
 ### Các công việc thực hiện trong tuần
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 |------|-----------|-------------|----------------|---------------|
-| 2 | **Thiết kế Sitemap & Wireframe giao diện SecureTable:** <br> - Phác thảo luồng màn hình cho khách quét QR bàn (`/?table=T01`) và 4 phân hệ nhân viên (`Reception`, `Kitchen`, `Inventory`, `Admin`) <br> - Chọn bảng màu ấm (`#efe4c8` / `#a34925`), chữ to rõ để dễ thao tác nhanh trong môi trường quán ăn | 19/10/2026 | 19/10/2026 | https://000079.awsfcaj.com/ |
-| 3 | **Thử nghiệm Prototype UI & Chuẩn hóa cấu trúc trang tĩnh:** <br> - Dựng thử nghiệm bố cục giao diện cục bộ (có thử qua bản mẫu `React + Vite` để căn chỉnh bố cục song ngữ và thẻ món ăn) <br> - Họp cùng nhóm thống nhất tổ chức bản triển khai AWS (`FrontEnd/`) bằng **HTML/CSS/JS thuần không phụ thuộc thư viện ngoài** (`index.html`, `table.html`, `login.html`, `callback.html`, `reception.html`, `kitchen.html`, `inventory.html`, `finance.html`, `audit.html`) để ai làm theo bài Workshop cũng có thể upload thẳng lên S3 | 20/10/2026 | 20/10/2026 | https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/GettingStarted.SimpleDistribution.html |
-| 4 | **Xây dựng bộ CSS dùng chung (`style.css`), Icon SVG (`icons.svg`) & `index.html`:** <br> - Thiết kế hệ thống stylesheet dùng chung (`style.css`), bộ biểu tượng nhẹ (`icons.svg`, `favicon.svg`) và trang điều hướng gốc `index.html` (có tham số `?table=T01` thì chuyển vào `/table.html`, không có mã bàn thì chuyển về `/login.html`) | 21/10/2026 | 21/10/2026 | https://docs.aws.amazon.com/wellarchitected/latest/serverless-applications-lens/web-applications.html |
-| 5 | **Nghiên cứu lưu trữ Frontend trên Private S3 + CloudFront (OAC):** <br> - Nghiên cứu cách lưu trữ web tĩnh mà **không bật S3 Static Website Hosting công khai**: giữ nguyên `ACLs disabled` cùng **Block all public access** và chỉ cho phép CloudFront đọc object qua **Origin Access Control (Sign requests)** | 22/10/2026 | 22/10/2026 | https://000094.awsfcaj.com/ <br> https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-content-restricting-access-to-s3.html |
-| 6 | **Tìm hiểu CloudFront Free Plan & Thiết kế tệp cấu hình `config.js`:** <br> - Tìm hiểu phạm vi miễn phí của **CloudFront Free Plan** (kèm AWS WAF) <br> - Thiết kế tệp cấu hình tách rời `config.js` (`cognitoDomain`, `clientId`, `userPoolId`) đóng băng bằng `Object.freeze` để dễ dàng cập nhật thông số Cognito trên S3 mà không phải sửa mã nghiệp vụ | 23/10/2026 | 23/10/2026 | https://000026.awsfcaj.com/ |
+| 2 | **Phác thảo Sitemap & Bố cục màn hình SecureTable:** <br> - Vẽ khung các trang dành cho khách quét QR bàn `/?table=T01` và 4 phân hệ nhân viên `Reception`, `Kitchen`, `Inventory`, `Admin` <br> - Chọn tông màu kem - nâu ấm `#efe4c8` và `#a34925`, ưu tiên cỡ chữ rõ và nút bấm lớn cho màn hình cảm ứng | 19/10/2026 | 19/10/2026 | https://000079.awsfcaj.com/ |
+| 3 | **Thử nghiệm bản mẫu & Chốt cấu trúc trang tĩnh:** <br> - Dựng thử giao diện mẫu bằng `React + Vite` trên máy để căn chỉnh bố cục thực đơn <br> - Họp nhóm thống nhất viết bộ `FrontEnd/` triển khai trên AWS bằng **HTML, CSS, JS thuần không dùng thư viện ngoài** gồm `index.html`, `table.html`, `login.html`, `callback.html`, `reception.html`, `kitchen.html`, `inventory.html`, `finance.html` và `audit.html` để người đọc Workshop có thể upload trực tiếp lên S3 | 20/10/2026 | 20/10/2026 | https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/GettingStarted.SimpleDistribution.html |
+| 4 | **Viết `style.css`, bộ biểu tượng `icons.svg` & trang gốc `index.html`:** <br> - Xây dựng file giao diện chung `style.css`, gom biểu tượng SVG vào `icons.svg`, `favicon.svg` <br> - Viết `index.html` tự kiểm tra đường dẫn: nếu có `?table=T01` thì chuyển sang `/table.html`, ngược lại chuyển về trang đăng nhập nhân viên `/login.html` | 21/10/2026 | 21/10/2026 | https://docs.aws.amazon.com/wellarchitected/latest/serverless-applications-lens/web-applications.html |
+| 5 | **Tìm hiểu lưu trữ Frontend trên Private S3 + CloudFront OAC:** <br> - Đọc tài liệu AWS về cách phân phối web tĩnh mà **không bật S3 Static Website Hosting công khai**: giữ nguyên `ACLs disabled`, bật **Block all public access** và chỉ cấp quyền đọc cho CloudFront qua **Origin Access Control** | 22/10/2026 | 22/10/2026 | https://000094.awsfcaj.com/ <br> https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-content-restricting-access-to-s3.html |
+| 6 | **Xem gói CloudFront Free Plan & Tách tệp cấu hình `config.js`:** <br> - Kiểm tra các tính năng nằm trong gói miễn phí của **CloudFront Free Plan** và AWS WAF đi kèm <br> - Tách riêng tệp `config.js` chứa `cognitoDomain`, `clientId`, `userPoolId` và khóa bằng `Object.freeze` để khi triển khai trên S3 chỉ cần sửa một tệp cấu hình duy nhất | 23/10/2026 | 23/10/2026 | https://000026.awsfcaj.com/ |
 
 ### Kết quả đạt được trong tuần 6
 
-* Chốt kiến trúc Frontend gọn nhẹ, trực quan, vừa có bản mẫu thử nghiệm cục bộ vừa chuẩn hóa bộ trang tĩnh `HTML/CSS/JS` phục vụ triển khai thực tế và hướng dẫn Workshop nhóm.
-* Thiết kế rõ ràng cơ chế điều hướng từ mã QR bàn (`index.html?table=T01` -> `table.html`) tách biệt với luồng nhân viên (`login.html`).
-* Nắm vững cách kết hợp **Private S3 Bucket + CloudFront OAC** và tệp cấu hình `config.js` không chứa khóa bí mật.
+* Chốt xong bộ khung Frontend tĩnh bằng `HTML, CSS, JS` nhẹ, dễ đọc và sẵn sàng đưa thẳng lên S3 + CloudFront.
+* Tách rõ luồng vào trang từ mã QR bàn sang `table.html` và luồng nhân viên về `login.html`.
+* Hiểu rõ cách khóa S3 Origin bằng **CloudFront OAC** và cách quản lý thông số Cognito an toàn trong `config.js`.

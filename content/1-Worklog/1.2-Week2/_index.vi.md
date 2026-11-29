@@ -8,25 +8,25 @@ pre: " <b> 1.2. </b> "
 
 ### Mục tiêu tuần 2
 
-* Nắm vững kiến trúc mạng đám mây trên AWS thông qua dịch vụ Amazon Virtual Private Cloud (Amazon VPC).
-* Hiểu cách quy hoạch dải IP (CIDR Block), phân chia Public Subnet và Private Subnet trên nhiều Availability Zones.
-* Làm chủ cơ chế định tuyến với Route Tables, Internet Gateway (IGW) và NAT Gateway.
-* Phân biệt rõ và thực hành thiết lập bảo mật mạng đa lớp bằng Security Groups (Stateful) và Network ACLs (Stateless).
-* Tìm hiểu các mô hình kết nối mạng nâng cao như VPC Peering và AWS Site-to-Site VPN.
+* Nắm vững kiến trúc mạng đám mây trên AWS qua dịch vụ Amazon VPC.
+* Hiểu cách chia dải địa chỉ CIDR và tách biệt Public Subnet với Private Subnet trên nhiều Availability Zones.
+* Thực hành cấu hình định tuyến bằng Route Tables, Internet Gateway và NAT Gateway.
+* Phân biệt và thiết lập kiểm soát lưu lượng mạng với Security Groups và Network ACLs.
+* Tìm hiểu mô hình kết nối mạng qua VPC Peering và AWS Site-to-Site VPN.
 
 ### Các công việc thực hiện trong tuần
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 |------|-----------|-------------|----------------|---------------|
-| 2 | **Quy hoạch mạng Amazon VPC:** <br> - Tìm hiểu khái niệm Amazon VPC, cách tính CIDR block (ví dụ `10.0.0.0/16`) <br> - Thiết kế kiến trúc mạng Multi-AZ gồm Public Subnets và Private Subnets <br> - Thực hành khởi tạo Custom VPC và các Subnets trên AWS Console | 21/09/2026 | 21/09/2026 | https://000003.awsfcaj.com/ |
-| 3 | **Định tuyến & Kết nối Internet:** <br> - Tìm hiểu cơ chế hoạt động của Route Table và Internet Gateway (IGW) <br> - Gắn IGW vào VPC và cấu hình Public Route Table (`0.0.0.0/0` trỏ về IGW) <br> - Bật thuộc tính Auto-assign Public IPv4 cho Public Subnet | 22/09/2026 | 22/09/2026 | https://000003.awsfcaj.com/ |
-| 4 | **Bảo mật tầng mạng (Security Group & NACL):** <br> - Phân tích sự khác biệt giữa Security Group (mức Instance, Stateful) và Network ACL (mức Subnet, Stateless) <br> - Thực hành cấu hình Inbound/Outbound Rules giới hạn IP và Port truy cập <br> - Kiểm thử luồng chặn/cho phép gói tin ICMP và SSH/HTTP | 23/09/2026 | 23/09/2026 | https://000003.awsfcaj.com/ |
-| 5 | **NAT Gateway cho Private Subnet:** <br> - Tìm hiểu bài toán cho phép máy chủ trong Private Subnet tải bản vá/gói phần mềm từ Internet mà không lộ IP Public <br> - Khởi tạo NAT Gateway đặt tại Public Subnet kèm Elastic IP <br> - Cấu hình Private Route Table định tuyến lưu lượng ra Internet qua NAT Gateway | 24/09/2026 | 24/09/2026 | https://000003.awsfcaj.com/ |
-| 6 | **Kết nối VPC Peering & VPN:** <br> - Tìm hiểu kết nối liên mạng giữa hai VPC qua VPC Peering và cập nhật Route Tables hai chiều <br> - Nghiên cứu kiến trúc AWS Site-to-Site VPN (Virtual Private Gateway, Customer Gateway) <br> - Xóa NAT Gateway, Elastic IP và các tài nguyên thực hành để tiết kiệm chi phí | 25/09/2026 | 25/09/2026 | https://000019.awsfcaj.com/ <br> https://000003.awsfcaj.com/ |
+| 2 | **Quy hoạch mạng Amazon VPC:** <br> - Tìm hiểu khái niệm Amazon VPC và cách chia dải CIDR như `10.0.0.0/16` <br> - Thiết kế sơ đồ mạng Multi-AZ gồm các Public Subnets và Private Subnets <br> - Thực hành tạo Custom VPC và Subnets trên AWS Console | 21/09/2026 | 21/09/2026 | https://000003.awsfcaj.com/ |
+| 3 | **Định tuyến & Kết nối Internet:** <br> - Tìm hiểu cách hoạt động của Route Table và Internet Gateway <br> - Gắn Internet Gateway vào VPC và trỏ tuyến `0.0.0.0/0` trên Public Route Table ra Internet Gateway <br> - Bật tự động cấp IPv4 công khai cho Public Subnet | 22/09/2026 | 22/09/2026 | https://000003.awsfcaj.com/ |
+| 4 | **Bảo mật tầng mạng với Security Group & NACL:** <br> - So sánh cơ chế Stateful ở mức máy chủ của Security Group với cơ chế Stateless ở mức Subnet của Network ACL <br> - Cấu hình Inbound/Outbound Rules giới hạn IP và cổng truy cập <br> - Thử chặn và mở gói tin ICMP, SSH, HTTP để quan sát kết quả | 23/09/2026 | 23/09/2026 | https://000003.awsfcaj.com/ |
+| 5 | **NAT Gateway cho Private Subnet:** <br> - Tìm hiểu cách cho máy chủ trong Private Subnet tải bản vá từ Internet mà không lộ địa chỉ IP công khai <br> - Tạo NAT Gateway đặt tại Public Subnet kèm Elastic IP <br> - Cập nhật Private Route Table đưa lưu lượng đi ra qua NAT Gateway | 24/09/2026 | 24/09/2026 | https://000003.awsfcaj.com/ |
+| 6 | **Kết nối VPC Peering & VPN:** <br> - Thực hành nối hai VPC bằng VPC Peering và cập nhật Route Tables hai chiều <br> - Đọc về kiến trúc AWS Site-to-Site VPN với Virtual Private Gateway và Customer Gateway <br> - Xóa ngay NAT Gateway, Elastic IP và tài nguyên lab sau khi làm xong để không phát sinh phí | 25/09/2026 | 25/09/2026 | https://000019.awsfcaj.com/ <br> https://000003.awsfcaj.com/ |
 
 ### Kết quả đạt được trong tuần 2
 
-* Tự tay thiết kế và triển khai hoàn chỉnh một Custom VPC theo chuẩn Multi-AZ với sự tách biệt rõ ràng giữa vùng mạng công cộng (Public Subnet) và vùng mạng nội bộ (Private Subnet).
-* Hiểu sâu cơ chế định tuyến gói tin trong VPC thông qua Route Tables, Internet Gateway và NAT Gateway.
-* Nắm vững tư duy bảo mật mạng chiều sâu (Defense in Depth): kết hợp Network ACL ở biên Subnet và Security Group ở từng máy chủ, hiểu rõ tính chất Stateful vs Stateless khi xử lý sự cố kết nối.
-* Nắm được kiến trúc kết nối mở rộng giữa nhiều VPC bằng VPC Peering và mô hình mạng lai (Hybrid Cloud) qua Site-to-Site VPN.
+* Tự thiết kế và tạo hoàn chỉnh một Custom VPC chạy trên nhiều Availability Zones, tách rõ vùng mạng công cộng và vùng mạng nội bộ.
+* Hiểu rõ luồng đi của gói tin qua Route Tables, Internet Gateway và NAT Gateway.
+* Biết cách phối hợp Network ACL ở biên Subnet với Security Group trên từng máy chủ và phân biệt rõ Stateful với Stateless khi kiểm tra lỗi kết nối.
+* Nắm được cách nối nhiều VPC qua VPC Peering và kết nối mạng doanh nghiệp qua Site-to-Site VPN.

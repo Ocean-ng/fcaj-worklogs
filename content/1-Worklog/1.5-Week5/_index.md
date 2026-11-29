@@ -8,23 +8,23 @@ pre: " <b> 1.5. </b> "
 
 ### Week 5 Objectives
 
-* Study the core principles of the **AWS Well-Architected Framework** in preparation for the team project phase.
-* Collaborate with teammates to survey small restaurant workflows and finalize the **SecureTable** project scope (an AWS Serverless Ingredient Management and QR Code Ordering System in `ap-southeast-1`).
-* Define clear 4-member team responsibilities: taking ownership of **Frontend development (Guest & Staff UI), browser-side security integration, S3 + CloudFront hosting, and product Demo recording**.
-* Review the team's architecture diagram, access model (account-free Guest + 4 Cognito Staff groups), and monthly budget estimate.
+* Review the **AWS Well-Architected Framework** ahead of our team project phase.
+* Survey small restaurant workflows with teammates and finalize the **SecureTable** topic - a serverless ingredient management and QR ordering system in `ap-southeast-1`.
+* Define roles across our 4-member team: taking responsibility for **Guest and Staff Frontend UI, browser-side security, S3 + CloudFront hosting, and product Demo recording**.
+* Review the architecture diagram, role boundaries, and monthly cost estimate together.
 
 ### Tasks Implemented This Week
 
 | Day | Task | Start Date | Completion Date | Reference Material |
 |------|-----------|-------------|----------------|---------------|
-| Mon | **AWS Well-Architected Framework Study:** <br> - Read overview documentation on the 6 AWS Well-Architected pillars, focusing on Security and Cost Optimization for small workloads | 12/10/2026 | 12/10/2026 | https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html |
-| Tue | **Team Problem Survey & Serverless Architecture Alignment:** <br> - Discuss operational pain points in ~10-table eateries (paper order mistakes, stock discrepancies, manual revenue tallying) <br> - Agree as a team on a **100% AWS Serverless** stack (S3, CloudFront, REST API Gateway, 8 Lambda functions, DynamoDB, Cognito, EventBridge Scheduler, SNS) to stay under $10/month | 13/10/2026 | 13/10/2026 | https://aws.amazon.com/serverless/ |
-| Wed | **Team Role Allocation & User Flow Mapping:** <br> - Finalize responsibilities: taking charge of **Frontend Web, client-side auth/XSS protection, S3/CloudFront delivery, and Product Demo** <br> - Map screen interactions for `Guest` (QR ordering) and the 4 Cognito Staff groups: `RECEPTION`, `KITCHEN`, `INVENTORY`, and `ADMIN` | 14/10/2026 | 14/10/2026 | https://docs.aws.amazon.com/wellarchitected/latest/serverless-applications-lens/web-applications.html |
-| Thu | **Reviewing Architecture Diagram & Budget Estimate:** <br> - Walk through browser-to-cloud request flows (**CloudFront + S3** -> **API Gateway / Cognito**) with teammates on `SecureTable_Architecture` <br> - Review the monthly cost estimate (~$7.60/month for 10 tables, ~40,000 REST API requests/month) referenced against AWS Pricing Calculator | 15/10/2026 | 15/10/2026 | https://calculator.aws/ |
-| Fri | **QR Session Risk Review & Team Proposal Finalization:** <br> - Discuss static table QR security limitations with the team (binding Guest Sessions strictly to `OPEN` bills and enforcing authorization in Backend Lambdas) <br> - Proofread the team's bilingual Vietnamese/English **Proposal** document | 16/10/2026 | 16/10/2026 | https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/welcome.html |
+| Mon | **AWS Well-Architected Framework Study:** <br> - Read overview documentation on the 6 Well-Architected pillars, focusing on Security and Cost Optimization for small workloads | 12/10/2026 | 12/10/2026 | https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html |
+| Tue | **Team Problem Survey & Serverless Architecture Alignment:** <br> - Discuss operational issues in ~10-table restaurants such as paper order mistakes, stock discrepancies, and manual revenue tracking <br> - Agree on an **AWS Serverless** stack using S3, CloudFront, REST API Gateway, 8 Lambda functions, DynamoDB, Cognito, EventBridge Scheduler, and SNS to stay under $10/month | 13/10/2026 | 13/10/2026 | https://aws.amazon.com/serverless/ |
+| Wed | **Team Role Allocation & Screen Flow Mapping:** <br> - Finalize 4-person task ownership: taking charge of **Frontend Web, client-side auth/XSS protection, S3/CloudFront deployment, and Product Demo** <br> - Map screen workflows for QR guests and the 4 Cognito Staff groups: `RECEPTION`, `KITCHEN`, `INVENTORY`, and `ADMIN` | 14/10/2026 | 14/10/2026 | https://docs.aws.amazon.com/wellarchitected/latest/serverless-applications-lens/web-applications.html |
+| Thu | **Reviewing Architecture Diagram & Budget Estimate:** <br> - Trace browser request paths through **CloudFront + S3** into **API Gateway and Cognito** on `SecureTable_Architecture` <br> - Check the $7.60/month demo estimate for 10 tables and ~40,000 monthly API requests using AWS Pricing Calculator | 15/10/2026 | 15/10/2026 | https://calculator.aws/ |
+| Fri | **Static QR Risk Discussion & Proposal Review:** <br> - Discuss limitations of fixed table QR codes with teammates, binding Guest Sessions strictly to `OPEN` bills and enforcing checks in Backend Lambdas <br> - Proofread the team's Vietnamese and English **Proposal** | 16/10/2026 | 16/10/2026 | https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/welcome.html |
 
 ### Week 5 Achievements
 
-* Clarified **SecureTable**'s functional scope and my exact responsibilities within the team (Frontend UI, S3/CloudFront delivery, and Product Demo).
-* Understood the cost and operational rationale behind choosing **AWS Serverless** (~$7.60/month demo budget) over always-on EC2/RDS servers.
-* Mapped user journeys for QR guests and all 4 staff groups in preparation for Week 6 UI design.
+* Defined **SecureTable**'s functional scope and my exact Frontend, S3/CloudFront, and Demo responsibilities within the team.
+* Understood why **AWS Serverless** at an estimated $7.60/month fits small restaurant workloads better than always-on EC2/RDS servers.
+* Mapped user journeys for QR diners and all 4 staff groups ahead of Week 6 UI implementation.
