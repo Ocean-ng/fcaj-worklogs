@@ -50,7 +50,7 @@ pre: " <b> 4.1. </b> "
 
 * **Định hình hướng thiết kế cho dự án nhóm sau đó:** Những gợi mở về kiến trúc Serverless, tổ chức dữ liệu gọn gàng và tính toán chi phí sớm trong sự kiện ngày `29/09/2026` đã giúp nhóm mình có định hướng rõ khi bước sang thiết kế hệ thống **SecureTable** với S3, CloudFront, API Gateway, Lambda, DynamoDB và EventBridge Scheduler.
 * **Chú trọng bảo mật ngay từ đầu:** Là sinh viên ngành **An toàn thông tin**, mình càng thấm hơn việc phải phân quyền IAM tối thiểu và kiểm soát dữ liệu chặt chẽ trước khi mở rộng thêm tính năng tự động hóa.
-* **Gắn kết cùng nhóm và lớp thực tập:** Có dịp gặp mặt trực tiếp các anh chị mentor và các bạn cùng lớp `FCAJ-FALL26` ngay trong tháng đầu tiên.
+* **Gắn kết cùng nhóm và các bạn thực tập sinh:** Có dịp gặp mặt trực tiếp các anh chị mentor và các bạn cùng khóa thực tập ngay trong tháng đầu tiên.
 
 ---
 

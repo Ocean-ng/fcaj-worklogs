@@ -21,7 +21,7 @@ Dưới đây là bảng tự đánh giá trung thực quá trình học tập v
 | 5 | **Tính kỷ luật** | Tuân thủ đúng thời gian biểu, nội quy chương trình FCAJ và các nguyên tắc bảo vệ tài khoản AWS | ✅ | ☐ | ☐ |
 | 6 | **Tính cầu tiến** | Lắng nghe góp ý từ mentor và các bạn trong nhóm để chỉnh sửa giao diện, luồng xử lý và tài liệu báo cáo | ✅ | ☐ | ☐ |
 | 7 | **Kỹ năng giao tiếp & trình bày** | Trình bày báo cáo kỹ thuật, kịch bản quay Demo sản phẩm và hướng dẫn triển khai mạch lạc, dễ theo dõi | ☐ | ✅ | ☐ |
-| 8 | **Hợp tác nhóm** | Phối hợp chặt với các thành viên nhóm `SecureTable` và lớp `FCAJ-FALL26` khi thống nhất API, phân quyền và kiểm thử | ✅ | ☐ | ☐ |
+| 8 | **Hợp tác nhóm** | Phối hợp chặt với các thành viên nhóm `SecureTable` và các bạn cùng khóa khi thống nhất API, phân quyền và kiểm thử | ✅ | ☐ | ☐ |
 | 9 | **Ứng xử chuyên nghiệp** | Tôn trọng mentor, ban tổ chức chương trình và các thành viên trong cộng đồng AWS Study Group VN | ✅ | ☐ | ☐ |
 | 10 | **Tư duy giải quyết vấn đề** | Bình tĩnh kiểm tra và xử lý các vướng mắc về mạng VPC, S3/CloudFront OAC, luồng đăng nhập Cognito PKCE và quyền IAM | ✅ | ☐ | ☐ |
 | 11 | **Đóng góp vào dự án / cộng đồng** | Hoàn thành phần Frontend & Demo của dự án nhóm `SecureTable` và viết 3 bài chia sẻ về bảo mật AWS trên nhóm học tập | ✅ | ☐ | ☐ |

@@ -50,7 +50,7 @@ pre: " <b> 4.1. </b> "
 
 * **Guiding Our Upcoming Team Project:** Discussions on Serverless design, structured data, and early cost planning on `29/09/2026` gave our team a clear direction when we later designed **SecureTable** on S3, CloudFront, API Gateway, Lambda, DynamoDB, and EventBridge Scheduler.
 * **Putting Security First:** As an **Information Assurance** student, the session reinforced why Least-Privilege IAM policies and clear data access rules must come before adding automation features.
-* **Connecting with Teammates:** Offered a great chance to meet mentors and fellow `FCAJ-FALL26` peers in person during Month 1.
+* **Connecting with Teammates:** Offered a great chance to meet mentors and fellow FCAJ interns in person during Month 1.
 
 ---
 

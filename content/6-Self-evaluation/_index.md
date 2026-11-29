@@ -21,7 +21,7 @@ Below is my honest self-evaluation across the internship criteria:
 | 5 | **Discipline** | Following schedules, FCAJ program rules, and AWS account security practices consistently | ✅ | ☐ | ☐ |
 | 6 | **Growth Mindset** | Listening to feedback from mentors and teammates to improve UI workflows, architecture choices, and report quality | ✅ | ☐ | ☐ |
 | 7 | **Communication & Presentation** | Writing clear technical reports, Demo scripts, and step-by-step deployment instructions | ☐ | ✅ | ☐ |
-| 8 | **Team Collaboration** | Working closely with `SecureTable` teammates and `FCAJ-FALL26` peers on API contracts, permissions, and E2E testing | ✅ | ☐ | ☐ |
+| 8 | **Team Collaboration** | Working closely with `SecureTable` teammates and fellow FCAJ interns on API contracts, permissions, and E2E testing | ✅ | ☐ | ☐ |
 | 9 | **Professional Conduct** | Showing respect toward mentors, program coordinators, and the AWS Study Group VN community | ✅ | ☐ | ☐ |
 | 10 | **Problem-Solving Mindset** | Troubleshooting VPC networking, S3/CloudFront OAC policies, Cognito PKCE redirects, and IAM permissions | ✅ | ☐ | ☐ |
 | 11 | **Contribution to Project/Community** | Delivering Frontend & Demo work for `SecureTable` and writing 3 AWS Security posts for the study group | ✅ | ☐ | ☐ |
