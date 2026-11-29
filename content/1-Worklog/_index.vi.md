@@ -8,7 +8,11 @@ pre: " <b> 1. </b> "
 
 Phần này ghi lại nhật ký công việc hằng ngày của mình trong suốt kỳ thực tập tại chương trình **First Cloud AI Journey**, kéo dài từ ngày **14/09/2026 đến ngày 14/12/2026**.
 
+<<<<<<< HEAD
 Là sinh viên chuyên ngành **An toàn thông tin** phụ trách mảng **Frontend, bảo mật giao diện và quay Demo sản phẩm** trong dự án nhóm **SecureTable** - hệ thống quản lý nguyên liệu và gọi món bằng mã QR trên AWS Serverless tại Region `ap-southeast-1`, mình ghi chép lại quá trình học nền tảng AWS Cloud trong tháng đầu, sau đó trực tiếp thiết kế giao diện cho khách gọi món và 4 bộ phận nhân viên `Reception`, `Kitchen`, `Inventory`, `Admin`, tích hợp đăng nhập **Amazon Cognito** theo luồng OAuth 2.0 Authorization Code + PKCE, chống XSS trên DOM, đưa website tĩnh lên **Amazon S3 riêng tư kết hợp CloudFront OAC, AWS WAF** và thực hiện quay Demo sản phẩm cho nhóm.
+=======
+Là sinh viên chuyên ngành **An toàn thông tin** đảm nhận vai trò **Frontend Developer, Bảo mật giao diện & Quay dựng Demo sản phẩm** trong dự án nhóm **SecureTable** (Hệ thống quản lý nguyên liệu và gọi món bằng mã QR trên nền tảng AWS Serverless tại Region `ap-southeast-1`), nhật ký ghi nhận trung thực quá trình học tập nền tảng AWS Cloud & Security trong tháng đầu, tiếp nối bằng quá trình thiết kế giao diện Guest & 4 phân hệ Staff (`Reception`, `Kitchen`, `Inventory`, `Admin`), tích hợp xác thực **Amazon Cognito (OAuth 2.0 Authorization Code + PKCE)**, bảo vệ hiển thị chống XSS, triển khai Frontend tĩnh lên **Private S3 + CloudFront (OAC, AWS WAF, `/v1/*` API routing)** và thực hiện quay Demo sản phẩm cho nhóm.
+>>>>>>> 21bb6bc8e320b6f2304d1432508ab71deaed7bc8
 
 Danh mục worklog từng tuần:
 
