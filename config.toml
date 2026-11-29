@@ -31,7 +31,7 @@ languageName = "English"
 name = "<i class='fab fa-aws'></i> AWS Study Group - Blog"
 identifier = "AWS Study Group"
 url = "https://cloudjourney.awsfcaj.com/"
-weight = 20
+weight = 10
 
 [[Languages.en.menu.shortcuts]]
 name = "<i class='fab fa-facebook'></i> AWS Study Group - FB Group"
@@ -48,7 +48,7 @@ languageName = "Tiếng Việt"
 name = "<i class='fab fa-aws'></i> AWS Study Group - Blog"
 identifier = "AWS Study Group"
 url = "https://cloudjourney.awsfcaj.com/"
-weight = 20
+weight = 10
 
 [[Languages.vi.menu.shortcuts]]
 name = "<i class='fab fa-facebook'></i> AWS Study Group - Nhóm FB"
