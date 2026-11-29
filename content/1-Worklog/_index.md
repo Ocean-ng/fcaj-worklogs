@@ -32,6 +32,6 @@ Weekly worklog directory:
 
 **Week 10:** [Publishing 3 AWS Security Posts on Study Group, WAI-ARIA Polish & 8-Lambda Contract Sync](1.10-week10/) - *16/11/2026 - 20/11/2026*
 
-**Week 11:** [Deploying Frontend on Private S3 + CloudFront OAC, E2E Testing & Recording the Product Demo](1.11-week11/) - *23/11/2026 - 29/11/2026*
+**Week 11:** [Deploying Frontend on Private S3 + CloudFront OAC, E2E Testing, Demo Editing & FCAJ Rules Review](1.11-week11/) - *23/11/2026 - 29/11/2026*
 
-**Week 12:** [Final SecureTable Project Review, Cost Explorer Check & Internship Report Submission](1.12-week12/) - *30/11/2026*
+**Week 12:** [Planned Final SecureTable Project Review & Internship Report Submission](1.12-week12/) - *30/11/2026 - Pending*

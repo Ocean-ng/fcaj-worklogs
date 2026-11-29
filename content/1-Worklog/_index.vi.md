@@ -32,6 +32,6 @@ Danh mục worklog theo từng tuần:
 
 **Tuần 10:** [Đăng 3 bài chia sẻ Bảo mật AWS trên Study Group, Tinh chỉnh WAI-ARIA & Đồng bộ 8 hàm Lambda](1.10-week10/) - *16/11/2026 - 20/11/2026*
 
-**Tuần 11:** [Triển khai Frontend lên Private S3 + CloudFront OAC, Kiểm thử E2E & Quay Demo sản phẩm](1.11-week11/) - *23/11/2026 - 29/11/2026*
+**Tuần 11:** [Triển khai Frontend lên Private S3 + CloudFront OAC, Kiểm thử E2E, Edit Demo & Review trang theo rules FCAJ](1.11-week11/) - *23/11/2026 - 29/11/2026*
 
-**Tuần 12:** [Tổng rà soát dự án SecureTable, Kiểm tra Cost Explorer & Nộp báo cáo thực tập](1.12-week12/) - *30/11/2026*
+**Tuần 12:** [Dự kiến tổng rà soát dự án SecureTable & Nộp báo cáo thực tập](1.12-week12/) - *30/11/2026 - Chưa cập nhật*
