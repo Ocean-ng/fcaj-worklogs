@@ -30,7 +30,7 @@ Trong thời gian tham gia chương trình **First Cloud AI Journey**, mình đ�
 
 &emsp;**Ban tổ chức:** AWS First Cloud AI Journey x Amazon - Tổ chức bởi anh Huỳnh Hoàng Long
 
-&emsp;**Thời gian:** 10:30 - 12:30, Thứ Sáu ngày 02/10/2026
+&emsp;**Thời gian:** Từ 08:30, Thứ Sáu ngày 02/10/2026
 
 &emsp;**Địa điểm:** Tầng 26, Tòa nhà Bitexco Financial Tower, Số 02 Hải Triều, Quận 1, TP. Hồ Chí Minh
 

@@ -6,9 +6,9 @@ chapter: false
 pre: " <b> 1. </b> "
 ---
 
-Phần này ghi lại nhật ký học tập và làm việc hằng ngày của mình trong kỳ thực tập tại chương trình **First Cloud AI Journey**, diễn ra từ ngày **14/09/2026 đến ngày 14/12/2026** với mốc hoàn tất nộp báo cáo vào ngày **30/11/2026**.
+Phần này ghi lại nhật ký học tập và làm việc hằng ngày của mình trong kỳ thực tập tại chương trình **First Cloud AI Journey**, diễn ra từ ngày **14/09/2026 đến ngày 14/12/2026** với mốc nộp báo cáo vào ngày **30/11/2026**.
 
-Là sinh viên chuyên ngành **An toàn thông tin** đảm nhận mảng **Frontend, bảo mật giao diện và quay Demo sản phẩm** trong dự án nhóm **SecureTable** - hệ thống quản lý nguyên liệu và gọi món bằng mã QR trên AWS Serverless tại Region `ap-southeast-1`, mình ghi chép cụ thể từng bài lab nền tảng trong giai đoạn đầu, tiếp nối bằng quá trình xây dựng 24 tệp giao diện tĩnh cho khách và 4 bộ phận nhân viên `Reception`, `Kitchen`, `Inventory`, `Admin`, tích hợp đăng nhập **Amazon Cognito** theo chuẩn OAuth 2.0 Authorization Code + PKCE, chặn lỗi DOM-based XSS bằng `textContent`, triển khai lên **Amazon S3 riêng tư kết hợp CloudFront OAC, AWS WAF** và thực hiện quay Demo sản phẩm cho nhóm.
+Là sinh viên chuyên ngành **An toàn thông tin** đảm nhận mảng **Frontend cho khách và nhân viên, bảo mật xác thực/chống XSS phía trình duyệt, triển khai S3 + CloudFront OAC và quay Demo sản phẩm** trong dự án nhóm **SecureTable** - hệ thống quản lý nguyên liệu và gọi món bằng mã QR trên AWS Serverless tại Region `ap-southeast-1` đang chạy tại [d2ywqygwcyo1r7.cloudfront.net](https://d2ywqygwcyo1r7.cloudfront.net/), mình ghi chép đầy đủ giai đoạn học lab AWS nền tảng và khảo sát ý tưởng trong tháng 9 - tháng 10, chốt đề tài ngày `21/10/2026`, lập trình 24 tệp giao diện tĩnh và triển khai hoàn chỉnh trong tháng 11.
 
 Danh mục worklog theo từng tuần:
 
@@ -18,20 +18,20 @@ Danh mục worklog theo từng tuần:
 
 **Tuần 3:** [Máy chủ Amazon EC2, SSM Session Manager, Auto Scaling & Tham dự 2 sự kiện AWS tại Bitexco](1.3-week3/) - *28/09/2026 - 02/10/2026*
 
-**Tuần 4:** [Lưu trữ & Cơ sở dữ liệu với Amazon S3, Pre-signed URL, Amazon RDS & Amazon DynamoDB](1.4-week4/) - *05/10/2026 - 09/10/2026*
+**Tuần 4:** [Khảo sát tìm ý tưởng web AWS & Thực hành Amazon S3, Amazon RDS, Amazon DynamoDB](1.4-week4/) - *05/10/2026 - 09/10/2026*
 
-**Tuần 5:** [Thực hành lab Serverless, Khảo sát nghiệp vụ & Chốt đề tài nhóm SecureTable](1.5-week5/) - *12/10/2026 - 16/10/2026*
+**Tuần 5:** [Thực hành lab Serverless Lambda, API Gateway, Cognito, AWS WAF, CloudFront & CloudWatch](1.5-week5/) - *12/10/2026 - 16/10/2026*
 
-**Tuần 6:** [Phác thảo giao diện Guest - Staff, Chuẩn hóa 24 tệp tĩnh, `index.html` & CloudFront OAC](1.6-week6/) - *19/10/2026 - 23/10/2026*
+**Tuần 6:** [AWS Cost Explorer, CloudTrail & Chốt đề tài Quản lý nhà hàng SecureTable ngày 21/10](1.6-week6/) - *19/10/2026 - 23/10/2026*
 
-**Tuần 7:** [Xây dựng trang gọi món QR `table.html` & Tích hợp đăng nhập Amazon Cognito PKCE](1.7-week7/) - *26/10/2026 - 30/10/2026*
+**Tuần 7:** [Phác thảo giao diện, Nghiên cứu Cognito PKCE, Chống XSS, CloudFront OAC & Chốt đặc tả API](1.7-week7/) - *26/10/2026 - 30/10/2026*
 
-**Tuần 8:** [Phát triển giao diện 4 bộ phận nhân viên, Nhật ký Audit & Chống XSS trong `ui.js`](1.8-week8/) - *02/11/2026 - 06/11/2026*
+**Tuần 8:** [Lập trình Frontend tĩnh `table.html`, Cognito PKCE, Chống XSS `ui.js` & 3 màn hình Lễ tân - Bếp - Kho](1.8-week8/) - *02/11/2026 - 06/11/2026*
 
-**Tuần 9:** [Đấu nối API `/v1/*` qua CloudFront, `Idempotency-Key`, `autoRefresh` & Tham dự AWS Cloud Mastery](1.9-week9/) - *09/11/2026 - 14/11/2026*
+**Tuần 9:** [Trang Admin Thu chi - Audit Logs, Đấu nối `/v1/*`, `Idempotency-Key`, WAI-ARIA & AWS Cloud Mastery](1.9-week9/) - *09/11/2026 - 14/11/2026*
 
-**Tuần 10:** [Đăng 3 bài chia sẻ Bảo mật AWS trên Study Group, Tinh chỉnh WAI-ARIA & Đồng bộ 8 hàm Lambda](1.10-week10/) - *16/11/2026 - 20/11/2026*
+**Tuần 10:** [Đăng 3 bài Blog Bảo mật AWS đầu tiên, Đối chiếu 8 hàm Lambda & Đẩy 24 tệp `FrontEnd/` lên GitHub](1.10-week10/) - *16/11/2026 - 20/11/2026*
 
-**Tuần 11:** [Triển khai Frontend lên Private S3 + CloudFront OAC, Kiểm thử E2E, Edit Demo & Review trang theo rules FCAJ](1.11-week11/) - *23/11/2026 - 29/11/2026*
+**Tuần 11:** [Triển khai S3 + CloudFront OAC, E2E Test, Demo & Edit video lọc ồn thêm nhạc, Duyệt Blog 4-6](1.11-week11/) - *23/11/2026 - 29/11/2026*
 
-**Tuần 12:** [Dự kiến tổng rà soát dự án SecureTable & Nộp báo cáo thực tập](1.12-week12/) - *30/11/2026 - Chưa cập nhật*
+**Tuần 12:** [Review lại Worklog, Check lại video Demo & Chuẩn bị nộp báo cáo thực tập](1.12-week12/) - *30/11/2026*

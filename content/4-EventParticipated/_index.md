@@ -30,7 +30,7 @@ During the **First Cloud AI Journey** internship, I attended **3 in-person event
 
 &emsp;**Organizer:** AWS First Cloud AI Journey x Amazon - Hosted by Huynh Hoang Long
 
-&emsp;**Date & Time:** 10:30 - 12:30, Friday, 02/10/2026
+&emsp;**Date & Time:** From 08:30, Friday, 02/10/2026
 
 &emsp;**Location:** 26th Floor, Bitexco Financial Tower, 02 Hai Trieu Street, District 1, Ho Chi Minh City
 

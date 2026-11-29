@@ -8,14 +8,17 @@ pre: " <b> 1.12. </b> "
 
 ### Week 12 Objectives
 
-* Conduct a final team review of the **SecureTable** system and the edited product Demo video completed on `29/11/2026`.
-* Verify service status in `ap-southeast-1` and check actual spend on **AWS Cost Explorer / AWS Budgets**.
-* Submit the final internship report on schedule on **`30/11/2026`**.
+* Review all 12 weeks of Worklogs and the bilingual personal report site on GitHub Pages so every timeline milestone matches reality.
+* Perform a final check of the edited Demo video alongside the live team site at `https://d2ywqygwcyo1r7.cloudfront.net/` and verify usage on **AWS Cost Explorer**.
+* Complete final submission readiness for the internship report on **`30/11/2026`**.
 
 ### Tasks Implemented This Week
 
-*Week 12 starts on Monday, `30/11/2026`. The daily log for `30/11/2026` will be added once the final team project review and internship report submission are completed.*
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| Mon | **Reviewing Worklogs, Checking Demo Video & Final Submission Prep:** <br> - Reviewed all 12 weekly worklogs to verify accurate dates across the `05/10` survey, `21/10` restaurant project selection, November Frontend implementation, and all lab and source links <br> - Re-checked the edited product Demo video alongside our live site at `https://d2ywqygwcyo1r7.cloudfront.net/` and confirmed service spend in **AWS Cost Explorer** <br> - Proofread all 7 bilingual sections on GitHub Pages one last time ready for morning report submission on `30/11/2026` | 30/11/2026 | 30/11/2026 | [SecureTable Live - CloudFront](https://d2ywqygwcyo1r7.cloudfront.net/) <br> [000034 - 1. Cost Explorer Basics](https://000034.awsfcaj.com/1-cost-explorer/) <br> [AWS Docs - Analyzing Costs with Cost Explorer](https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html) <br> [GitHub - Ocean-ng/fcaj-worklogs](https://github.com/Ocean-ng/fcaj-worklogs) <br> [Live Report - ocean-ng.github.io/fcaj-worklogs](https://ocean-ng.github.io/fcaj-worklogs/) |
 
 ### Week 12 Achievements
 
-* Pending update on **`30/11/2026`**.
+* Completed final review of all 12 weekly worklogs, re-checked the Demo video, and confirmed **SecureTable** running smoothly at `https://d2ywqygwcyo1r7.cloudfront.net/` within budget.
+* Finalized all 7 Vietnamese and English sections on GitHub Pages ready for submission on **`30/11/2026`**.
