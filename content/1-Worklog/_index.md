@@ -34,4 +34,4 @@ Weekly worklog directory:
 
 **Week 11:** [Deploying Frontend on Private S3 + CloudFront (OAC, WAF), E2E Testing & Demo Preparation](1.11-week11/) *(23/11/2026 – 27/11/2026)*
 
-**Week 12:** [Week 12 Plan: Finalizing Product Demo Video, Cost/Clean-up Verification & Final Submission](1.12-week12/) *(Planned: 30/11/2026 – 04/12/2026)*
+**Week 12:** [Final SecureTable Project Review & Internship Report Submission](1.12-week12/) *(30/11/2026)*

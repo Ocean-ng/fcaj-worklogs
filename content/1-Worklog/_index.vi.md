@@ -34,4 +34,4 @@ Danh mục worklog từng tuần:
 
 **Tuần 11:** [Triển khai Frontend lên Private S3 + CloudFront (OAC, WAF), Kiểm thử E2E & Chuẩn bị quay Demo](1.11-week11/) *(23/11/2026 – 27/11/2026)*
 
-**Tuần 12:** [Kế hoạch Tuần 12: Hoàn thiện Video Demo, Rà soát Chi phí / Clean-up & Nộp báo cáo cuối kỳ](1.12-week12/) *(Dự kiến: 30/11/2026 – 04/12/2026)*
+**Tuần 12:** [Tổng rà soát dự án SecureTable & Hoàn tất nộp báo cáo thực tập](1.12-week12/) *(30/11/2026)*
