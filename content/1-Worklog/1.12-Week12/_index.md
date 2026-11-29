@@ -8,17 +8,17 @@ pre: " <b> 1.12. </b> "
 
 ### Week 12 Objectives
 
-* Review all 12 weeks of Worklogs and the bilingual personal report site on GitHub Pages so every timeline milestone matches reality.
-* Perform a final check of the edited Demo video alongside the live team site at `https://d2ywqygwcyo1r7.cloudfront.net/` and verify usage on **AWS Cost Explorer**.
-* Complete final submission readiness for the internship report on **`30/11/2026`**.
+* Confirm that our team lead synced the final consolidated `FrontEnd/` and `Lambda/` deployment package into our main team repository `deniedp4kg/Restaurant_Management_AWS` on `30/11/2026`.
+* Review all 12 weeks of Worklogs against real GitHub commit timestamps and verify the edited Demo video alongside our live site at `https://d2ywqygwcyo1r7.cloudfront.net/`.
+* Verify spend on **AWS Cost Explorer** and complete final preparation for morning submission on **`30/11/2026`**.
 
 ### Tasks Implemented This Week
 
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| Mon | **Reviewing Worklogs, Checking Demo Video & Final Submission Prep:** <br> - Reviewed all 12 weekly worklogs to verify accurate dates across the `05/10` survey, `21/10` restaurant project selection, November Frontend implementation, and all lab and source links <br> - Re-checked the edited product Demo video alongside our live site at `https://d2ywqygwcyo1r7.cloudfront.net/` and confirmed service spend in **AWS Cost Explorer** <br> - Proofread all 7 bilingual sections on GitHub Pages one last time ready for morning report submission on `30/11/2026` | 30/11/2026 | 30/11/2026 | [SecureTable Live - CloudFront](https://d2ywqygwcyo1r7.cloudfront.net/) <br> [000034 - 1. Cost Explorer Basics](https://000034.awsfcaj.com/1-cost-explorer/) <br> [AWS Docs - Analyzing Costs with Cost Explorer](https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html) <br> [GitHub - Ocean-ng/fcaj-worklogs](https://github.com/Ocean-ng/fcaj-worklogs) <br> [Live Report - ocean-ng.github.io/fcaj-worklogs](https://ocean-ng.github.io/fcaj-worklogs/) |
+| Mon | **Final Repo Sync Check, Worklog Audit & Demo Review Before Submission:** <br> - Confirmed our team lead synced the final consolidated `FrontEnd/` and `Lambda/` bundle into our main team repository `deniedp4kg/Restaurant_Management_AWS` via commit `dbb7f68` on `30/11/2026` <br> - Audited all 12 weekly worklogs so every date matches actual history from our `05/10` survey and `21/10` project selection through my `18-19/11` React Frontend commits, final static consolidation, and `29/11` Demo and Blog approvals <br> - Re-checked the edited Demo video, read through sections 2 Proposal and 5 Workshop one final time to avoid errors or mix-ups, and verified the live site `https://d2ywqygwcyo1r7.cloudfront.net/` and **AWS Cost Explorer** metrics ready for morning submission on `30/11/2026` | 30/11/2026 | 30/11/2026 | [GitHub Commit dbb7f68 - Final FrontEnd Sync](https://github.com/deniedp4kg/Restaurant_Management_AWS/commit/dbb7f68) <br> [SecureTable Live - CloudFront](https://d2ywqygwcyo1r7.cloudfront.net/) <br> [000034 - 1. Cost Explorer Basics](https://000034.awsfcaj.com/1-cost-explorer/) <br> [GitHub - Ocean-ng/fcaj-worklogs](https://github.com/Ocean-ng/fcaj-worklogs) <br> [Live Report - ocean-ng.github.io/fcaj-worklogs](https://ocean-ng.github.io/fcaj-worklogs/) |
 
 ### Week 12 Achievements
 
-* Completed final review of all 12 weekly worklogs, re-checked the Demo video, and confirmed **SecureTable** running smoothly at `https://d2ywqygwcyo1r7.cloudfront.net/` within budget.
-* Finalized all 7 Vietnamese and English sections on GitHub Pages ready for submission on **`30/11/2026`**.
+* Confirmed the final `FrontEnd/` and `Lambda/` release is synced cleanly in our main team repository and matches the live deployment at `https://d2ywqygwcyo1r7.cloudfront.net/`.
+* Verified chronological accuracy across all 12 weeks of Worklogs, re-checked the Demo video, and finalized all 7 bilingual sections on GitHub Pages ready for morning submission on **`30/11/2026`**.
