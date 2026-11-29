@@ -19,7 +19,7 @@ When building systems on AWS, security goes beyond firewalls and private network
 
 ### 1. Protect the Root User
 
-The AWS account Root user holds unrestricted access to all resources in the account. AWS strongly recommends using the Root user only for tasks that explicitly require root privileges, and never creating programmatic access keys for the Root user. Multi-Factor Authentication (**MFA**) must be enforced on the Root user across all AWS account types.
+The AWS account Root user holds unrestricted access to all resources in the account. AWS strongly recommends using the Root user only for tasks that explicitly require root privileges, and never creating programmatic access keys for the Root user. Multi-Factor Authentication **MFA** must be enforced on the Root user across all AWS account types.
 
 ### 2. Use Appropriate Identities and Temporary Credentials
 
@@ -27,11 +27,11 @@ For human users within an organization, AWS recommends identity **federation** w
 
 Temporary credentials automatically expire after a defined lifetime, after which AWS rejects them for new API requests. This eliminates the risk of distributing or embedding long-term static credentials in application code.
 
-### 3. Grant Only the Permissions Workloads Actually Need (Least Privilege)
+### 3. Grant Only the Permissions Workloads Actually Need
 
 The **Principle of Least Privilege** means granting only the minimum permissions required to complete a specific task, scoped by actions, resources, and conditions.
 
-For example, if an application only needs to read objects whose keys start with `reports/`, the IAM policy should scope `s3:GetObject` strictly to that prefix (`arn:aws:s3:::example-bucket/reports/*`). In Amazon S3, "folders" shown in the console are actually object key prefixes rather than physical directories. If the workload also needs to list objects under that prefix, `s3:ListBucket` must be granted separately on the bucket ARN with a `s3:prefix` condition.
+For example, if an application only needs to read objects whose keys start with `reports/`, the IAM policy should scope `s3:GetObject` strictly to `arn:aws:s3:::example-bucket/reports/*`. In Amazon S3, "folders" shown in the console are actually object key prefixes rather than physical directories. If the workload also needs to list objects under that prefix, `s3:ListBucket` must be granted separately on the bucket ARN with a `s3:prefix` condition.
 
 ### 4. Audit Account Activity with AWS CloudTrail
 

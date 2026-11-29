@@ -50,7 +50,7 @@ Edge security is only effective when the downstream Origin is locked down as wel
 
 ---
 
-### Post Screenshots on AWS Study Group VN
+### Original Post on AWS Study Group VN
 
 ![Blog 4 Facebook Post Part 1 on AWS Study Group VN](/images/3-BlogsPosted/blog4-fb-post-1.jpg)
 

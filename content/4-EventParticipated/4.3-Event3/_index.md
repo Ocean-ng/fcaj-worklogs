@@ -12,7 +12,7 @@ pre: " <b> 4.3. </b> "
 
 * **Event Name:** AWS Cloud Mastery
 * **Organizer:** AWS First Cloud AI Journey & AWS Study Group VN Community
-* **Date & Time:** Saturday Morning, 14/11/2026
+* **Date & Time:** 08:30 - 12:00, Saturday Morning, 14/11/2026
 * **Location:** AWS Vietnam Office - 26th Floor, Bitexco Financial Tower, 02 Hai Trieu Street, District 1, Ho Chi Minh City
 * **Role:** Attendee
 * **Event Recap Post on AWS Study Group VN:** [View Chau Bao's Recap Post on Facebook Group](https://www.facebook.com/groups/awsstudygroupfcj/permalink/2340764136688545/)

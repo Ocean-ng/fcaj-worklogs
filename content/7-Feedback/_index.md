@@ -22,12 +22,15 @@ Overall, the program was reasonably relevant for learning foundational cloud sec
 **4. Practical Project & Teamwork Growth**  
 The internship helped me get familiar with the **AWS Well-Architected Framework**, estimate and monitor budgets using **AWS Pricing Calculator** and **AWS Budgets**, collaborate across a 4-person team connecting Frontend and Backend interfaces, publish bilingual pages with Git and Hugo, and maintain weekly worklogs.
 
-**5. Community Sharing Culture in AWS Study Group VN**  
-The knowledge-sharing spirit of First Cloud AI Journey stood out clearly. Working with my teammates to ship **SecureTable** alongside a step-by-step **Workshop** guide and writing AWS Security study posts for the group helped reinforce what I read.
+**5. Community Culture & Knowledge Sharing in AWS Study Group VN**  
+The knowledge-sharing spirit of First Cloud AI Journey stood out clearly. Working with my teammates to ship **SecureTable** alongside a step-by-step **Workshop** guide and writing 6 AWS technical posts for the group helped reinforce what I read.
+
+**6. Internship Policies & Benefits**  
+The program offers flexible self-study scheduling, a free structured workshop library, and guidance on claiming AWS Free Tier credits so students can practice hands-on without worrying about budget pressure. Another major highlight is free access to high-quality in-person events at the AWS Vietnam office such as the AWS Cloud & AI Day Watch Party, Fireside Chat with Dr. Werner Vogels, and AWS Cloud Mastery.
 
 ---
 
-### Summary Reflection Questions
+### Additional Reflection Questions
 
 * **What was I most satisfied with during the internship?**  
   Deploying **SecureTable** on a live AWS account alongside my teammates, combined with attending 3 in-person events at the AWS Vietnam office on the 26th floor of Bitexco - especially hearing directly from Amazon CTO Dr. Werner Vogels and AWS Solutions Architects.
@@ -40,8 +43,13 @@ The knowledge-sharing spirit of First Cloud AI Journey stood out clearly. Workin
 
 ---
 
-### Suggestions & Acknowledgments
+### Suggestions & Expectations
 
-I hope future cohorts of **First Cloud AI Journey** will introduce a dedicated **Cloud Blue Team / DFIR** track covering attack log analysis, threat hunting, and malware remediation on AWS.
+* **Suggestions to improve the internship experience:**  
+  I hope future cohorts of **First Cloud AI Journey** will introduce a dedicated **Cloud Blue Team / DFIR** track covering attack log analysis, threat hunting, and malware remediation on AWS.
 
-I would like to sincerely thank our mentors, the FCAJ Admin team, Amazon Web Services Viet Nam Company Limited, and my **SecureTable** teammates for their support and collaboration throughout this internship!
+* **Would I like to stay involved with the program in the future?**  
+  I would be glad to stay connected with the **AWS Study Group VN** community, especially for sessions covering cloud security, log analysis, and incident investigation, and to share practical report tips with incoming interns whenever helpful.
+
+* **Acknowledgments:**  
+  I would like to sincerely thank our mentors, the FCAJ Admin team, Amazon Web Services Viet Nam Company Limited, and my **SecureTable** teammates for their support and collaboration throughout this internship!

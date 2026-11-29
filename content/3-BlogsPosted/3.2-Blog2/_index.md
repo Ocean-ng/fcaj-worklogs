@@ -21,7 +21,7 @@ AWS is responsible for **“Security of the Cloud”**: protecting the global in
 
 ### Responsibilities Shift by Service Model
 
-* **With Amazon EC2 (IaaS):** Customers must manage the guest operating system, security patches, installed application software, and Security Group firewall rules. AWS secures the underlying physical hosts and hypervisor, but does not patch or manage guest OS instances on the customer's behalf.
+* **With Amazon EC2:** Customers must manage the guest operating system, security patches, installed application software, and Security Group firewall rules. AWS secures the underlying physical hosts and hypervisor, but does not patch or manage guest OS instances on the customer's behalf.
 * **With Managed Services like Amazon S3:** AWS operates the infrastructure layer, storage operating system, and service platform. Customers remain responsible for data classification, encryption configuration choices, bucket policies, and IAM access permissions.
 
 ### System Design Security Checklist

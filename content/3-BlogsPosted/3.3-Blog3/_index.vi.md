@@ -23,11 +23,11 @@ Root user có toàn quyền truy cập tài nguyên trong tài khoản AWS. AWS 
 
 ### 2. Dùng danh tính phù hợp và thông tin xác thực tạm thời
 
-Với người dùng trong tổ chức, AWS khuyến nghị dùng đăng nhập liên kết danh tính (*federation*) và thông tin xác thực tạm thời; **IAM Identity Center** là một lựa chọn để quản lý tập trung quyền truy cập. Với ứng dụng hoặc workload chạy trên AWS, nên dùng **IAM Role** để cấp quyền cần thiết.
+Với người dùng trong tổ chức, AWS khuyến nghị dùng đăng nhập liên kết danh tính *federation* và thông tin xác thực tạm thời; **IAM Identity Center** là một lựa chọn để quản lý tập trung quyền truy cập. Với ứng dụng hoặc workload chạy trên AWS, nên dùng **IAM Role** để cấp quyền cần thiết.
 
 Thông tin xác thực tạm thời có thời hạn. Khi hết hạn, AWS không chấp nhận chúng cho các yêu cầu API mới. Cách này giúp giảm việc phải phân phối hoặc nhúng thông tin xác thực dài hạn vào ứng dụng.
 
-### 3. Chỉ cấp quyền ứng dụng thực sự cần (Least Privilege)
+### 3. Chỉ cấp quyền ứng dụng thực sự cần theo nguyên tắc Least Privilege
 
 Nguyên tắc *least privilege* là chỉ cấp những quyền cần để hoàn thành một công việc, giới hạn theo hành động, tài nguyên và điều kiện phù hợp.
 

@@ -77,7 +77,7 @@ Amazon Bedrock supports locking the `bedrock:GuardrailIdentifier` condition dire
 
 ---
 
-### Post Screenshots on AWS Study Group VN
+### Original Post on AWS Study Group VN
 
 ![Blog 6 Facebook Post Part 1 on AWS Study Group VN](/images/3-BlogsPosted/blog6-fb-post-1.jpg)
 

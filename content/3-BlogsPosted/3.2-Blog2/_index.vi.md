@@ -21,7 +21,7 @@ AWS chịu trách nhiệm bảo vệ **“security of the cloud”**: hạ tần
 
 ### Trách nhiệm thay đổi theo loại dịch vụ
 
-* **Với Amazon EC2:** Khách hàng cần quản lý hệ điều hành khách (Guest OS), cập nhật bản vá, phần mềm cài trên máy và cấu hình Security Group. AWS bảo vệ hạ tầng bên dưới, nhưng không tự quản lý thay hệ điều hành và ứng dụng do khách hàng triển khai trên EC2.
+* **Với Amazon EC2:** Khách hàng cần quản lý hệ điều hành khách, cập nhật bản vá, phần mềm cài trên máy và cấu hình Security Group. AWS bảo vệ hạ tầng bên dưới, nhưng không tự quản lý thay hệ điều hành và ứng dụng do khách hàng triển khai trên EC2.
 * **Với dịch vụ được quản lý như Amazon S3:** AWS vận hành hạ tầng, hệ điều hành và nền tảng của dịch vụ. Khách hàng vẫn cần quản lý dữ liệu, phân loại tài sản, lựa chọn cấu hình mã hóa và cấp quyền phù hợp bằng IAM.
 
 ### Checklist khi thiết kế hệ thống

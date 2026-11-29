@@ -12,7 +12,7 @@ pre: " <b> 4.3. </b> "
 
 * **Tên sự kiện:** AWS Cloud Mastery
 * **Đơn vị tổ chức:** Chương trình AWS First Cloud AI Journey & Cộng đồng AWS Study Group VN
-* **Thời gian:** Sáng Thứ Bảy, ngày 14/11/2026
+* **Thời gian:** 08:30 - 12:00, Sáng Thứ Bảy ngày 14/11/2026
 * **Địa điểm:** Văn phòng AWS Việt Nam - Tầng 26, Tòa nhà Bitexco Financial Tower, Số 02 Hải Triều, Quận 1, TP. Hồ Chí Minh
 * **Vai trò:** Người tham dự
 * **Link bài tổng kết sự kiện trên AWS Study Group VN:** [Xem bài đăng của anh Châu Bảo trên Facebook Group](https://www.facebook.com/groups/awsstudygroupfcj/permalink/2340764136688545/)

@@ -22,26 +22,34 @@ Nội dung chương trình nhìn chung ở mức phù hợp để mình tiếp c
 **4. Cơ hội rèn luyện kỹ năng làm dự án nhóm**  
 Kỳ thực tập giúp mình làm quen với tư duy thiết kế theo **AWS Well-Architected Framework**, biết cách ước tính và theo dõi chi phí qua **AWS Pricing Calculator** cùng **AWS Budgets**, phối hợp làm việc nhóm 4 người giữa Frontend và Backend, dùng Git/Hugo để dựng trang báo cáo song ngữ và duy trì ghi chép Worklog hằng tuần.
 
-**5. Tinh thần chia sẻ của cộng đồng AWS Study Group VN**  
-Tinh thần học hỏi và chia sẻ của cộng đồng First Cloud AI Journey là điểm mình ghi nhận rõ nhất. Việc cùng nhóm hoàn thiện sản phẩm **SecureTable** kèm bộ tài liệu **Workshop** hướng dẫn từng bước và tự tổng hợp các bài viết về bảo mật AWS đăng lên nhóm giúp mình nhớ kiến thức lâu hơn.
+**5. Văn hóa và tinh thần chia sẻ của cộng đồng AWS Study Group VN**  
+Tinh thần học hỏi và chia sẻ của cộng đồng First Cloud AI Journey là điểm mình ghi nhận rõ nhất. Việc cùng nhóm hoàn thiện sản phẩm **SecureTable** kèm bộ tài liệu **Workshop** hướng dẫn từng bước và tự tổng hợp 6 bài viết kỹ thuật về AWS đăng lên nhóm giúp mình nhớ kiến thức lâu hơn.
+
+**6. Chính sách và quyền lợi dành cho thực tập sinh**  
+Chương trình tạo điều kiện linh hoạt về thời gian tự học, cung cấp lộ trình bài lab miễn phí kèm hướng dẫn nhận AWS Free Tier credit để sinh viên thực hành mà không lo áp lực chi phí. Điểm cộng rất lớn nữa là thực tập sinh được tham dự miễn phí các sự kiện chất lượng ngay tại văn phòng AWS Việt Nam như AWS Cloud & AI Day Watch Party, Fireside Chat cùng Dr. Werner Vogels và AWS Cloud Mastery.
 
 ---
 
-### Trả lời các câu hỏi tổng kết
+### Một số câu hỏi khác
 
 * **Điều mình hài lòng nhất trong thời gian thực tập:**  
   Được cùng các bạn trong nhóm tự tay đưa sản phẩm **SecureTable** lên chạy trên tài khoản AWS thật, đồng thời được tham dự 3 sự kiện trực tiếp tại văn phòng AWS Việt Nam ở tầng 26 Bitexco - đặc biệt là buổi trò chuyện cùng CTO Amazon Dr. Werner Vogels và các anh chị Solutions Architect.
 
 * **Điều chương trình có thể cải thiện thêm cho các khóa sau:**  
-  Mình thấy lộ trình hiện tại trên AWS đã ổn và vừa sức đối với các bạn theo hướng Developer. Còn với tụi em bên mảng Cybersecurity, tụi em sẽ hứng thú hơn rất nhiều nếu chương trình có thêm các chủ đề và bài lab thực chiến về đọc phân tích logs, điều tra sự cố và xử lý, gỡ bỏ mã độc trong môi trường Cloud.
+  Mình thấy lộ trình hiện tại trên AWS đã ổn và vừa sức đối với các bạn theo hướng Developer. Còn với các bạn theo mảng Cybersecurity như tụi mình, tụi mình sẽ hứng thú hơn rất nhiều nếu chương trình có thêm các chủ đề và bài lab thực chiến về đọc phân tích logs, điều tra sự cố và xử lý, gỡ bỏ mã độc trong môi trường Cloud.
 
 * **Nếu giới thiệu cho bạn bè, mình có khuyên họ thực tập tại FCAJ không?**  
   **Có, tùy theo định hướng của mỗi bạn.** Mình sẽ khuyên tham gia đối với những bạn bên ngành Kỹ thuật phần mềm, hoặc những bạn ngành An toàn thông tin thực sự muốn đi sâu vào mảng hạ tầng và bảo mật kiến trúc Cloud.
 
 ---
 
-### Đề xuất & Lời cảm ơn
+### Đề xuất & Mong muốn
 
-Mình mong trong các khóa tới, chương trình **First Cloud AI Journey** có thể mở rộng thêm nhánh thực hành dành riêng cho mảng **Blue Team / DFIR trên Cloud** như phân tích nhật ký tấn công, săn tìm mối đe dọa và xử lý mã độc trên hạ tầng AWS.
+* **Đề xuất để cải thiện trải nghiệm trong kỳ thực tập:**  
+  Mình mong trong các khóa tới, chương trình **First Cloud AI Journey** có thể mở rộng thêm nhánh thực hành dành riêng cho mảng **Blue Team / DFIR trên Cloud** như phân tích nhật ký tấn công, săn tìm mối đe dọa và xử lý mã độc trên hạ tầng AWS.
 
-Em xin gửi lời cảm ơn chân thành tới các anh chị Mentor, đội ngũ Admin chương trình First Cloud AI Journey, Công ty TNHH Amazon Web Services Việt Nam và các bạn cùng nhóm **SecureTable** đã đồng hành, hỗ trợ em trong suốt kỳ thực tập vừa qua!
+* **Mình có muốn tiếp tục đồng hành cùng chương trình trong tương lai không?**  
+  Mình sẵn sàng tiếp tục theo dõi và tham gia các buổi chia sẻ cộng đồng của **AWS Study Group VN**, đặc biệt là những chuyên đề liên quan đến bảo mật đám mây, phân tích log và điều tra sự cố, đồng thời chia sẻ lại kinh nghiệm làm báo cáo cho các bạn khóa sau khi cần.
+
+* **Lời cảm ơn:**  
+  Em xin gửi lời cảm ơn chân thành tới các anh chị Mentor, đội ngũ Admin chương trình First Cloud AI Journey, Công ty TNHH Amazon Web Services Việt Nam và các bạn cùng nhóm **SecureTable** đã đồng hành, hỗ trợ em trong suốt kỳ thực tập vừa qua!

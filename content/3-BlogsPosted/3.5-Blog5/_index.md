@@ -49,7 +49,7 @@ In real-world projects such as sending end-of-day revenue summaries, exporting w
 
 ---
 
-### Post Screenshots on AWS Study Group VN
+### Original Post on AWS Study Group VN
 
 ![Blog 5 Facebook Post Part 1 on AWS Study Group VN](/images/3-BlogsPosted/blog5-fb-post-1.jpg)
 
