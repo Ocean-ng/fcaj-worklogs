@@ -8,7 +8,7 @@ pre: " <b> 3.1. </b> "
 
 # Exploring the Shared Responsibility Model and Amazon S3 Data Security
 
-* **Published on:** [AWS Study Group VN Facebook Group](https://www.facebook.com/groups/660548818043427/user/100016726392723)
+* **Published on:** [AWS Study Group VN Facebook Group Post](https://www.facebook.com/groups/660548818043427/?multi_permalinks=2341017026663256)
 * **Author:** Thuy Nga
 
 ---

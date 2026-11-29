@@ -8,7 +8,7 @@ pre: " <b> 3.2. </b> "
 
 # AWS Shared Responsibility Model
 
-* **Published on:** [AWS Study Group VN Facebook Group](https://www.facebook.com/groups/660548818043427/user/100016726392723)
+* **Published on:** [AWS Study Group VN Facebook Group Post](https://www.facebook.com/groups/660548818043427/?multi_permalinks=2341013596663599)
 * **Author:** Thuy Nga
 
 ---

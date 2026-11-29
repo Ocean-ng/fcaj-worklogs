@@ -8,7 +8,7 @@ pre: " <b> 3.3. </b> "
 
 # AWS Security: Starting with Identity and Access Control
 
-* **Published on:** [AWS Study Group VN Facebook Group](https://www.facebook.com/groups/660548818043427/user/100016726392723)
+* **Published on:** [AWS Study Group VN Facebook Group Post](https://www.facebook.com/groups/660548818043427/?multi_permalinks=2341006246664334)
 * **Author:** Thuy Nga
 
 ---

@@ -8,7 +8,7 @@ pre: " <b> 3.1. </b> "
 
 # Tìm hiểu mô hình trách nhiệm chung và bảo mật dữ liệu Amazon S3
 
-* **Nơi đăng:** [Nhóm Facebook AWS Study Group VN](https://www.facebook.com/groups/660548818043427/user/100016726392723)
+* **Nơi đăng:** [Bài viết trên nhóm Facebook AWS Study Group VN](https://www.facebook.com/groups/660548818043427/?multi_permalinks=2341017026663256)
 * **Tác giả:** Thúy Nga
 
 ---

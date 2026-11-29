@@ -8,7 +8,7 @@ pre: " <b> 3.3. </b> "
 
 # AWS Security: Bắt đầu từ danh tính và quyền truy cập
 
-* **Nơi đăng:** [Nhóm Facebook AWS Study Group VN](https://www.facebook.com/groups/660548818043427/user/100016726392723)
+* **Nơi đăng:** [Bài viết trên nhóm Facebook AWS Study Group VN](https://www.facebook.com/groups/660548818043427/?multi_permalinks=2341006246664334)
 * **Tác giả:** Thúy Nga
 
 ---
