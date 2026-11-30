@@ -8,7 +8,7 @@ pre: " <b> 1. </b> "
 
 Phần này ghi lại nhật ký học tập và làm việc hằng ngày của mình trong kỳ thực tập **First Cloud AI Journey**, từ **14/09/2026 đến 14/12/2026** với mốc nộp báo cáo ngày **30/11/2026**.
 
-Trong dự án nhóm **SecureTable** tại [d2ywqygwcyo1r7.cloudfront.net](https://d2ywqygwcyo1r7.cloudfront.net/), mình đảm nhận mảng **Frontend và Security** gồm giao diện khách và nhân viên, bảo mật xác thực, chống XSS, thiết lập bảo vệ S3 + CloudFront OAC/WAF cùng quay dựng Demo sản phẩm. Nhật ký bám sát từng mốc thực tế từ giai đoạn học lab AWS và khảo sát ý tưởng tháng 9 - 10, chốt đề tài ngày `21/10/2026`, trực tiếp dựng và nộp bản React + Vite `frontend/` lên [repo nhóm](https://github.com/deniedp4kg/Restaurant_Management_AWS/commit/0dc2ff7) ngày `18-19/11`, sau đó phối hợp để bạn Khang cải tiến và rút gọn sang bản tĩnh 24 tệp HTML/CSS/JS thuần, chạy test E2E, đọc kiểm tra Proposal & Workshop và dựng video Demo.
+Trong dự án nhóm **SecureTable** tại [d2ywqygwcyo1r7.cloudfront.net](https://d2ywqygwcyo1r7.cloudfront.net/), mình đảm nhận mảng **Frontend và Security** gồm giao diện khách và nhân viên, bảo mật xác thực, chống XSS, thiết lập bảo vệ S3 + CloudFront OAC/WAF cùng quay dựng Demo sản phẩm. Nhật ký bám sát từng mốc thực tế từ giai đoạn học lab AWS và khảo sát ý tưởng tháng 9 - 10, chốt đề tài ngày `21/10/2026`, trực tiếp dựng và nộp bản React + Vite `frontend/` lên [repo nhóm](https://github.com/deniedp4kg/Restaurant_Management_AWS/commit/0dc2ff7) ngày `18-19/11`, sau đó phối hợp với nhóm để cải tiến Frontend, chạy test E2E, đọc kiểm tra Proposal & Workshop và dựng video Demo.
 
 Danh mục worklog theo từng tuần:
 
