@@ -1,6 +1,6 @@
 ---
 title : "Xây dựng Backend"
-date : 2024-01-01
+date : 2026-11-30
 weight : 6
 chapter : false
 pre : " <b> 5.6. </b> "
@@ -32,14 +32,14 @@ Sau khi gộp các function có cùng nghiệp vụ, SecureTable tổ chức bac
 | `SecureTable-Report` | Tạo và gửi báo cáo định kỳ | EventBridge Scheduler |
 | `SecureTable-Backup` | Khởi tạo sao lưu DynamoDB sang S3 | EventBridge Scheduler |
 
-**Lưu ý:** `Report` và `Backup` không cần API công khai. Việc tạo lịch EventBridge, cấu hình SNS và S3 backup được thực hiện ở [5.7 – Tự động hóa Báo cáo & Sao lưu dữ liệu](../5.7-Automation).
+**Lưu ý:** `Report` và `Backup` không cần API công khai. Việc tạo lịch EventBridge, cấu hình SNS và S3 backup được thực hiện ở [5.7 – Tự động hóa Báo cáo & Sao lưu dữ liệu](../5.7-automation).
 
 ## 3. Thứ tự triển khai
 
 Chúng ta sẽ thực hiện theo ba phần:
 
-1. [5.6.1 – Tổng quan Backend & Thiết kế API](../5.6-Backend-dev/5.6.1-Overview): Xác định những endpoint mà Guest và Staff cần, phương thức HTTP và Lambda xử lý.
-2. [5.6.2 – Tạo và Cấu hình các AWS Lambda Functions](../5.6-Backend-dev/5.6.2-Lambda): Tạo function, upload mã nguồn, cấu hình runtime và cấp IAM Execution Role.
-3. [5.6.3 – Tích hợp Lambda với Amazon API Gateway](../5.6-Backend-dev/5.6.3-APIgw): Tạo REST API, gắn Lambda proxy integration, bật Cognito Authorizer và cấu hình CloudFront để frontend gọi API.
+1. [5.6.1 – Tổng quan Backend & Thiết kế API](../5.6-backend-dev/5.6.1-overview): Xác định những endpoint mà Guest và Staff cần, phương thức HTTP và Lambda xử lý.
+2. [5.6.2 – Tạo và Cấu hình các AWS Lambda Functions](../5.6-backend-dev/5.6.2-lambda): Tạo function, upload mã nguồn, cấu hình runtime và cấp IAM Execution Role.
+3. [5.6.3 – Tích hợp Lambda với Amazon API Gateway](../5.6-backend-dev/5.6.3-apigw): Tạo REST API, gắn Lambda proxy integration, bật Cognito Authorizer và cấu hình CloudFront để frontend gọi API.
 
 **Lưu ý:** Các bảng DynamoDB phải được tạo đúng tên và khóa tại mục 5.4 trước khi kiểm thử Lambda. Ngoài ra, frontend sẽ chỉ gọi được API khi API Gateway đã được deploy và behavior `/v1/*` của CloudFront được cấu hình đúng.

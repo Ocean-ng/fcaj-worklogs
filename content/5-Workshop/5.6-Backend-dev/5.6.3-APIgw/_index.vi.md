@@ -1,6 +1,6 @@
 ---
 title : "Tích hợp Lambda với Amazon API Gateway"
-date : 2024-01-01
+date : 2026-11-30
 weight : 3
 chapter : false
 pre : " <b> 5.6.3. </b> "
@@ -184,4 +184,4 @@ https://<api-id>.execute-api.ap-southeast-1.amazonaws.com/dev/v1/guest/menu
 - `CachingDisabled` ngăn CloudFront lưu cache phản hồi API động. `AllViewerExceptHostHeader` chuyển tiếp những header cần thiết, bao gồm `Authorization`, đồng thời sử dụng Host của API Gateway Origin. Đây là cấu hình phù hợp với API Gateway sử dụng Bearer Token.
 - Vì frontend và API có chung CloudFront domain, các request `fetch('/v1/...')` thông thường **không cần cấu hình CORS riêng**. Nếu sau này frontend gọi trực tiếp domain `execute-api`, cần cấu hình CORS phù hợp.
 
-Sau khi hoàn thành, **frontend SecureTable đã được kết nối với AWS Lambda thông qua CloudFront và API Gateway**, đồng thời các API Staff được xác thực bằng Cognito. Ở phần tiếp theo, [**5.7 – Tự động hóa Báo cáo & Sao lưu dữ liệu**](../../5.7-Automation), chúng ta sẽ cấu hình EventBridge Scheduler, Amazon SNS và cơ chế xuất backup từ DynamoDB sang Amazon S3.
+Sau khi hoàn thành, **frontend SecureTable đã được kết nối với AWS Lambda thông qua CloudFront và API Gateway**, đồng thời các API Staff được xác thực bằng Cognito. Ở phần tiếp theo, [**5.7 – Tự động hóa Báo cáo & Sao lưu dữ liệu**](../../5.7-automation), chúng ta sẽ cấu hình EventBridge Scheduler, Amazon SNS và cơ chế xuất backup từ DynamoDB sang Amazon S3.

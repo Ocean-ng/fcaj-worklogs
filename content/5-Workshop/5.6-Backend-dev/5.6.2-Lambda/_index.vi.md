@@ -1,6 +1,6 @@
 ---
 title : "Tạo và Cấu hình các AWS Lambda Functions"
-date : 2024-01-01
+date : 2026-11-30
 weight : 2
 chapter : false
 pre : " <b> 5.6.2. </b> "
@@ -108,7 +108,7 @@ Với `SecureTable-GuestServices`:
 1. Mở file **`Lambda/GuestServices/SecureTable-GuestServices.json`** trên GitHub.
 2. Sao chép toàn bộ nội dung JSON.
 3. Tìm và thay **tất cả** giá trị `<YOUR_ACCOUNT_ID>` bằng **AWS Account ID gồm 12 chữ số** của tài khoản đang sử dụng.
-4. Kiểm tra tên bảng DynamoDB và Region trong policy trùng với tài nguyên đã tạo tại mục [5.4](../../5.4-Database-setup).
+4. Kiểm tra tên bảng DynamoDB và Region trong policy trùng với tài nguyên đã tạo tại mục [5.4](../../5.4-database-setup).
 
 Ví dụ, một ARN mẫu:
 
@@ -118,7 +118,7 @@ arn:aws:dynamodb:ap-southeast-1:<YOUR_ACCOUNT_ID>:table/SecureTable-Bills
 
 Sau khi thay placeholder, ARN phải có đúng Account ID thực tế. **IAM không tự động thay thế `<YOUR_ACCOUNT_ID>`** khi lưu policy.
 
-Đối với **`SecureTable-Backup.json`**, cần thay thêm `<YOUR_BACKUP_BUCKET>` bằng tên S3 bucket lưu backup. Đối với **`SecureTable-Report.json`**, kiểm tra ARN của SNS Topic `SecureTable-FinancialReports`; cách tạo và cấu hình các tài nguyên này sẽ được hướng dẫn trong mục [5.7](../../5.7-Automation).
+Đối với **`SecureTable-Backup.json`**, cần thay thêm `<YOUR_BACKUP_BUCKET>` bằng tên S3 bucket lưu backup. Đối với **`SecureTable-Report.json`**, kiểm tra ARN của SNS Topic `SecureTable-FinancialReports`; cách tạo và cấu hình các tài nguyên này sẽ được hướng dẫn trong mục [5.7](../../5.7-automation).
 
 ### 4.2. Gắn Inline Policy vào Execution Role
 
@@ -153,8 +153,8 @@ Bảng sau là **cấu hình khởi đầu tham khảo** cho môi trường demo
 | `SecureTable-Kitchen` | 256 MB | 15 giây |
 | `SecureTable-Inventory` | 512 MB | 30 giây |
 | `SecureTable-AdminDashboard` | 512 MB | 30 giây |
-| `SecureTable-Report` | Theo tác vụ | Cấu hình ở [5.7](../../5.7-Automation) |
-| `SecureTable-Backup` | Theo tác vụ | Cấu hình ở [5.7](../../5.7-Automation) |
+| `SecureTable-Report` | Theo tác vụ | Cấu hình ở [5.7](../../5.7-automation) |
+| `SecureTable-Backup` | Theo tác vụ | Cấu hình ở [5.7](../../5.7-automation) |
 
 **Lưu ý:** Memory và Timeout không được xác định bởi file IAM Policy. Nếu Lambda báo lỗi `Task timed out` hoặc thiếu bộ nhớ, kiểm tra CloudWatch Logs và điều chỉnh cấu hình phù hợp. Với API đồng bộ, cần lưu ý giới hạn timeout phía API Gateway.
 
@@ -173,7 +173,7 @@ Lặp lại quy trình **Tạo function → Upload ZIP → Cấu hình → Tạo
 | `SecureTable-Report` | `SecureTable-Report.zip` | `SecureTable-Report.json` | Tổng hợp và gửi báo cáo qua SNS |
 | `SecureTable-Backup` | `SecureTable-Backup.zip` | `SecureTable-Backup.json` | Khởi tạo DynamoDB Export to S3 |
 
-Hai function **`SecureTable-Report`** và **`SecureTable-Backup`** không cần tích hợp API Gateway. Chúng được kích hoạt bằng **Amazon EventBridge Scheduler**; chúng ta sẽ cấu hình lịch chạy, SNS và backup trong mục [5.7 – Tự động hóa Báo cáo & Sao lưu dữ liệu](../../5.7-Automation).
+Hai function **`SecureTable-Report`** và **`SecureTable-Backup`** không cần tích hợp API Gateway. Chúng được kích hoạt bằng **Amazon EventBridge Scheduler**; chúng ta sẽ cấu hình lịch chạy, SNS và backup trong mục [5.7 – Tự động hóa Báo cáo & Sao lưu dữ liệu](../../5.7-automation).
 
 ## 7. Kiểm tra kết quả
 

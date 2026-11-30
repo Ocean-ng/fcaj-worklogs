@@ -1,6 +1,6 @@
 ---
 title : "Backend Development"
-date : 2024-01-01
+date : 2026-11-30
 weight : 6
 chapter : false
 pre : " <b> 5.6. </b> "
@@ -32,14 +32,14 @@ After consolidating functions that handle related business operations, SecureTab
 | `SecureTable-Report` | Generate and send scheduled reports | EventBridge Scheduler |
 | `SecureTable-Backup` | Initiate DynamoDB backups to S3 | EventBridge Scheduler |
 
-**Note:** `Report` and `Backup` do not require public API endpoints. EventBridge schedules, SNS configuration, and S3 backups will be covered in [5.7 – Automated Reporting & Data Backup](../5.7-Automation).
+**Note:** `Report` and `Backup` do not require public API endpoints. EventBridge schedules, SNS configuration, and S3 backups will be covered in [5.7 – Automated Reporting & Data Backup](../5.7-automation).
 
 ## 3. Deployment Order
 
 We will proceed through three sections:
 
-1. [5.6.1 – Backend Overview & API Design](5.6.1-Overview): Identify the endpoints required by Guests and Staff, their HTTP methods, and the Lambda functions that handle them.
-2. [5.6.2 – Creating and Configuring AWS Lambda Functions](5.6.2-Lambda): Create functions, upload source code, configure runtimes, and assign IAM Execution Roles.
-3. [5.6.3 – Integrating Lambda with Amazon API Gateway](5.6.3-APIgw): Create a REST API, configure Lambda proxy integration, enable the Cognito Authorizer, and configure CloudFront so the frontend can call the API.
+1. [5.6.1 – Backend Overview & API Design](5.6.1-overview): Identify the endpoints required by Guests and Staff, their HTTP methods, and the Lambda functions that handle them.
+2. [5.6.2 – Creating and Configuring AWS Lambda Functions](5.6.2-lambda): Create functions, upload source code, configure runtimes, and assign IAM Execution Roles.
+3. [5.6.3 – Integrating Lambda with Amazon API Gateway](5.6.3-apigw): Create a REST API, configure Lambda proxy integration, enable the Cognito Authorizer, and configure CloudFront so the frontend can call the API.
 
 **Note:** DynamoDB tables must be created with the correct names and keys in Section 5.4 before testing the Lambda functions. In addition, the frontend can call the API only after API Gateway has been deployed and the `/v1/*` CloudFront behavior has been configured correctly.

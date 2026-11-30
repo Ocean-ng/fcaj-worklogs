@@ -1,6 +1,6 @@
 ---
 title : "Creating and Configuring AWS Lambda Functions"
-date : 2024-01-01
+date : 2026-11-30
 weight : 2
 chapter : false
 pre : " <b> 5.6.2. </b> "
@@ -108,7 +108,7 @@ For `SecureTable-GuestServices`:
 1. Open **`Lambda/GuestServices/SecureTable-GuestServices.json`** on GitHub.
 2. Copy the entire JSON content.
 3. Find and replace **every** occurrence of `<YOUR_ACCOUNT_ID>` with the **12-digit AWS Account ID** of the account you are using.
-4. Verify that the DynamoDB table names and Region in the policy match the resources created in [Section 5.4](../../5.4-Database-setup).
+4. Verify that the DynamoDB table names and Region in the policy match the resources created in [Section 5.4](../../5.4-database-setup).
 
 For example, a sample ARN:
 
@@ -118,7 +118,7 @@ arn:aws:dynamodb:ap-southeast-1:<YOUR_ACCOUNT_ID>:table/SecureTable-Bills
 
 After replacing the placeholder, the ARN must contain the actual Account ID. **IAM does not automatically replace `<YOUR_ACCOUNT_ID>`** when the policy is saved.
 
-For **`SecureTable-Backup.json`**, also replace `<YOUR_BACKUP_BUCKET>` with the name of the S3 bucket used for backups. For **`SecureTable-Report.json`**, verify the ARN of the SNS Topic `SecureTable-FinancialReports`. These resources will be created and configured in [Section 5.7](../../5.7-Automation).
+For **`SecureTable-Backup.json`**, also replace `<YOUR_BACKUP_BUCKET>` with the name of the S3 bucket used for backups. For **`SecureTable-Report.json`**, verify the ARN of the SNS Topic `SecureTable-FinancialReports`. These resources will be created and configured in [Section 5.7](../../5.7-automation).
 
 ### 4.2. Attach an Inline Policy to the Execution Role
 
@@ -153,8 +153,8 @@ The following table provides **suggested initial settings** for a demo environme
 | `SecureTable-Kitchen` | 256 MB | 15 seconds |
 | `SecureTable-Inventory` | 512 MB | 30 seconds |
 | `SecureTable-AdminDashboard` | 512 MB | 30 seconds |
-| `SecureTable-Report` | Depends on the task | Configure in [Section 5.7](../../5.7-Automation) |
-| `SecureTable-Backup` | Depends on the task | Configure in [Section 5.7](../../5.7-Automation) |
+| `SecureTable-Report` | Depends on the task | Configure in [Section 5.7](../../5.7-automation) |
+| `SecureTable-Backup` | Depends on the task | Configure in [Section 5.7](../../5.7-automation) |
 
 **Note:** Memory and Timeout are not defined by the IAM Policy file. If a Lambda function reports a `Task timed out` error or runs out of memory, check CloudWatch Logs and adjust the configuration accordingly. For synchronous APIs, also consider the timeout limits of API Gateway.
 
@@ -173,7 +173,7 @@ Repeat the process of **Create function → Upload ZIP → Configure → Create 
 | `SecureTable-Report` | `SecureTable-Report.zip` | `SecureTable-Report.json` | Generate reports and send them through SNS |
 | `SecureTable-Backup` | `SecureTable-Backup.zip` | `SecureTable-Backup.json` | Initiate DynamoDB Export to S3 |
 
-The **`SecureTable-Report`** and **`SecureTable-Backup`** functions do not need API Gateway integration. They are triggered by **Amazon EventBridge Scheduler**; we will configure their schedules, SNS, and backups in [Section 5.7 – Automated Reporting & Data Backup](../../5.7-Automation).
+The **`SecureTable-Report`** and **`SecureTable-Backup`** functions do not need API Gateway integration. They are triggered by **Amazon EventBridge Scheduler**; we will configure their schedules, SNS, and backups in [Section 5.7 – Automated Reporting & Data Backup](../../5.7-automation).
 
 ## 7. Verify the Results
 

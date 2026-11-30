@@ -1,6 +1,6 @@
 ---
 title : "Database Setup"
-date : 2024-01-01
+date : 2026-11-30
 weight : 4
 chapter : false
 pre : " <b> 5.4. </b> "
@@ -112,6 +112,6 @@ To allow Reception to open bills, table records must first be created in DynamoD
 3. Confirm that the tables use **On-demand** capacity mode.
 4. Verify that **TTL** is enabled for the session and idempotency tables.
 
-**Note:** **Point-in-Time Recovery (PITR)** must be enabled for the 13 tables included in the export-to-S3 backup scope. We will configure and verify PITR in [5.7 – Automated Reporting & Data Backup](../5.7-Automation). PITR incurs separate charges, even when no export job is running.
+**Note:** **Point-in-Time Recovery (PITR)** must be enabled for the 13 tables included in the export-to-S3 backup scope. We will configure and verify PITR in [5.7 – Automated Reporting & Data Backup](../5.7-automation). PITR incurs separate charges, even when no export job is running.
 
-Once these steps are complete, the database is ready to be connected to Lambda in [5.6 – Backend Development with AWS Lambda & API Gateway](../5.6-Backend-dev).
+Once these steps are complete, the database is ready to be connected to Lambda in [5.6 – Backend Development with AWS Lambda & API Gateway](../5.6-backend-dev).
