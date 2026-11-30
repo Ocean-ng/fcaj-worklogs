@@ -14,7 +14,7 @@ Dưới đây là bảng tự đánh giá quá trình học tập và làm việ
 
 | STT | Tiêu chí | Mô tả | Tốt | Khá | Trung bình |
 | --- | ----------------------------------- | ------------------------------------------------------------------------------------------------ | --- | --- | ---------- |
-| 1 | **Kiến thức và kỹ năng chuyên môn** | Nắm các khái niệm cơ bản về hạ tầng AWS & An toàn thông tin, áp dụng vào bài lab và phần việc được giao trong dự án nhóm | ☐ | ☐ | ✅ |
+| 1 | **Kiến thức và kỹ năng chuyên môn** | Nắm các khái niệm cơ bản về hạ tầng AWS & An toàn thông tin, áp dụng vào bài lab và phần việc được giao trong dự án nhóm | ☐ | ✅ | ☐ |
 | 2 | **Khả năng học hỏi** | Làm quen dần với các dịch vụ AWS thông qua việc đọc tài liệu AWS Documentation và thực hành bài lab | ☐ | ☐ | ✅ |
 | 3 | **Sự chủ động** | Tự tìm hiểu khi gặp lỗi cấu hình, chủ động kiểm thử giao diện với API và xóa tài nguyên sau khi làm lab | ☐ | ✅ | ☐ |
 | 4 | **Tinh thần trách nhiệm** | Hoàn thành đầy đủ worklog, bài blog, phần việc Frontend & Security, kiểm thử E2E và quay dựng Demo sản phẩm đúng hạn | ✅ | ☐ | ☐ |

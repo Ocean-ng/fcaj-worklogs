@@ -14,7 +14,7 @@ Below is my self-evaluation across the internship criteria:
 
 | No. | Criterion | Description | Good | Fair | Average |
 | --- | ----------------------------------- | ------------------------------------------------------------------------------------------------ | --- | --- | ---------- |
-| 1 | **Technical Knowledge & Skills** | Understanding core AWS infrastructure & Information Security concepts and applying them to labs and assigned project tasks | ☐ | ☐ | ✅ |
+| 1 | **Technical Knowledge & Skills** | Understanding core AWS infrastructure & Information Security concepts and applying them to labs and assigned project tasks | ☐ | ✅ | ☐ |
 | 2 | **Learning Agility** | Gradually getting familiar with AWS services through official AWS Documentation and hands-on lab exercises | ☐ | ☐ | ✅ |
 | 3 | **Proactiveness** | Investigating configuration issues, testing UI-to-API flows, and cleaning up resources after labs | ☐ | ✅ | ☐ |
 | 4 | **Sense of Responsibility** | Completing weekly worklogs, blog posts, Frontend & Security tasks, E2E testing, and product Demo production on time | ✅ | ☐ | ☐ |
