@@ -8,17 +8,17 @@ pre: " <b> 1.12. </b> "
 
 ### Mục tiêu tuần 12
 
-* Kiểm tra xác nhận bản `FrontEnd/` và `Lambda/` hợp nhất cuối cùng đã được nhóm trưởng đồng bộ hoàn chỉnh lên repo chính của nhóm `deniedp4kg/Restaurant_Management_AWS` vào ngày `30/11/2026`.
-* Review lại toàn bộ nhật ký Worklog 12 tuần khớp chính xác từng mốc thời gian và commit thực tế trên GitHub, đồng thời kiểm tra lại video Demo cùng website live tại `https://d2ywqygwcyo1r7.cloudfront.net/`.
-* Đối chiếu chi phí trên **AWS Cost Explorer** và hoàn tất chuẩn bị nộp báo cáo thực tập đúng hạn vào sáng ngày **`30/11/2026`**.
+* Xác nhận gói `FrontEnd/` và `Lambda/` bản cuối đã được đồng bộ lên repo chính của nhóm ngày `30/11`.
+* Review lại toàn bộ Worklog 12 tuần cho khớp mốc thời gian và commit thực tế.
+* Check lại video Demo, mục Proposal, Workshop, trang live và AWS Cost Explorer trước khi nộp bài.
 
-### Các công việc thực hiện trong tuần
+### Các công việc đã làm trong tuần
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| 2 | **Đối chiếu đồng bộ Repo nhóm, Review lại Worklog & Check Demo trước khi nộp bài:** <br> - Xác nhận bản `FrontEnd/` + `Lambda/` hợp nhất cuối cùng đã được nhóm trưởng cập nhật hoàn tất lên repo chính `deniedp4kg/Restaurant_Management_AWS` qua commit `dbb7f68` trong ngày `30/11/2026` <br> - Review lại toàn bộ Worklog 12 tuần cho khớp hoàn toàn với lịch sử thực tế từ khảo sát `05/10`, chốt đề tài `21/10`, commit Frontend React của mình ngày `18-19/11` đến giai đoạn ghép bản tĩnh, triển khai live và duyệt Blog `29/11` <br> - Check lại lần cuối video Demo, đọc kiểm tra lại mục 2 Proposal và 5 Workshop để tránh sai sót hay nhầm lẫn, kiểm tra website live `https://d2ywqygwcyo1r7.cloudfront.net/` cùng chi phí trên **AWS Cost Explorer** để nộp báo cáo vào sáng `30/11/2026` | 30/11/2026 | 30/11/2026 | [GitHub Commit dbb7f68 - Final FrontEnd Sync](https://github.com/deniedp4kg/Restaurant_Management_AWS/commit/dbb7f68) <br> [SecureTable Live - CloudFront](https://d2ywqygwcyo1r7.cloudfront.net/) <br> [000034 - 1. Cost Explorer Basics](https://000034.awsfcaj.com/1-cost-explorer/) <br> [GitHub - Ocean-ng/fcaj-worklogs](https://github.com/Ocean-ng/fcaj-worklogs) <br> [Live Report - ocean-ng.github.io/fcaj-worklogs](https://ocean-ng.github.io/fcaj-worklogs/vi/) |
+| 2 | - Xác nhận nhóm trưởng đã đồng bộ gói `FrontEnd/` bản cải tiến + `Lambda/` lên repo nhóm qua commit `dbb7f68` ngày `30/11` <br> - Review lại toàn bộ Worklog 12 tuần khớp lịch sử từ khảo sát `05/10`, chốt đề tài `21/10`, commit `frontend/` ngày `18-19/11` đến duyệt Blog `29/11` <br> - Check lại lần cuối video Demo, đọc rà lại 2 Proposal, 5 Workshop, trang live `https://d2ywqygwcyo1r7.cloudfront.net/` và AWS Cost Explorer chuẩn bị nộp bài | 30/11/2026 | 30/11/2026 | [Commit dbb7f68 - Final Sync](https://github.com/deniedp4kg/Restaurant_Management_AWS/commit/dbb7f68) <br> [SecureTable Live](https://d2ywqygwcyo1r7.cloudfront.net/) <br> [000034 - Cost Explorer](https://000034.awsfcaj.com/1-cost-explorer/) <br> [GitHub - Ocean-ng/fcaj-worklogs](https://github.com/Ocean-ng/fcaj-worklogs) <br> [Live Report - GitHub Pages](https://ocean-ng.github.io/fcaj-worklogs/vi/) |
 
-### Kết quả đạt được trong tuần 12
+### Kết quả đạt được tuần 12
 
-* Xác nhận mã nguồn `FrontEnd/` và `Lambda/` bản cuối đã đồng bộ sạch trên repo chính của nhóm và khớp hoàn toàn với hệ thống đang chạy tại `https://d2ywqygwcyo1r7.cloudfront.net/`.
-* Rà soát xong 100% logic thời gian của 12 tuần Worklog, kiểm tra kỹ video Demo cùng cả 7 chuyên mục song ngữ trên GitHub Pages, sẵn sàng nộp báo cáo vào sáng ngày **`30/11/2026`**.
+* Xác nhận mã nguồn bản cuối đã đồng bộ sạch trên repo nhóm và khớp với hệ thống đang chạy live.
+* Rà soát xong toàn bộ 12 tuần Worklog, video Demo cùng 7 mục báo cáo song ngữ sẵn sàng nộp bài sáng **`30/11/2026`**.
